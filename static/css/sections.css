@@ -18,3 +18,38 @@
 .about-bio > * {
   break-inside: avoid;
 }
+
+.pillars {
+  display: grid;
+  gap: 2.5rem;
+}
+
+.pillar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.pillar-icon {
+  width: 1.625rem;
+  height: 1.625rem;
+  color: #b69b72;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.pillar:hover .pillar-icon {
+  color: #72243d;
+  transform: translateY(-2px);
+}
+
+.pillar-desc {
+  max-width: 26ch;
+}
+
+@media (min-width: 640px) {
+  .pillars {
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 2rem;
+  }
+}
