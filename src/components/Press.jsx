@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import SectionHeading from "./SectionHeading";
 import { EMAIL } from "../lib/site";
 
@@ -49,13 +49,26 @@ const assets = [
 ];
 
 const palette = [
-  { id: 1, name: "Ivory", hex: "#F6EFE9" },
-  { id: 2, name: "Burgundy", hex: "#72243D" },
-  { id: 3, name: "Gold", hex: "#B69B72" },
-  { id: 4, name: "Ink", hex: "#242424" },
+  { id: 1, name: "Ivory", hex: "#F6EFE9", text: "#72243D" },
+  { id: 2, name: "Burgundy", hex: "#72243D", text: "#F6EFE9" },
+  { id: 3, name: "Gold", hex: "#B69B72", text: "#242424" },
+  { id: 4, name: "Ink", hex: "#242424", text: "#F6EFE9" },
 ];
 
-const Press = () => (
+const Press = () => {
+  const [copied, setCopied] = useState(false);
+
+  const copy = async (hex) => {
+    try {
+      await navigator.clipboard.writeText(hex);
+      setCopied(true);
+      window.setTimeout(() => setCopied(false), 1600);
+    } catch {
+      setCopied(false);
+    }
+  };
+
+  return (
   <section name="press" className="w-full bg-white py-16 md:py-24">
     <div className="mx-auto flex max-w-screen-2xl flex-col px-6 md:px-10">
       <SectionHeading
@@ -122,25 +135,28 @@ const Press = () => (
           </div>
 
           <div>
-            <p className="font-sans text-[10px] font-semibold uppercase tracking-[0.2em] text-muted">
-              Palette
-            </p>
+            <div className="flex items-baseline justify-between gap-4">
+              <p className="font-sans text-[10px] font-semibold uppercase tracking-[0.2em] text-muted">
+                Palette
+              </p>
+              <p className="font-sans text-[10px] uppercase tracking-[0.14em] text-muted">
+                {copied ? "Copied" : "Tap to copy"}
+              </p>
+            </div>
             <ul className="mt-3 grid grid-cols-2 gap-3">
-              {palette.map(({ id, name, hex }) => (
-                <li key={id} className="flex items-center gap-3">
-                  <span
-                    aria-hidden="true"
-                    className="h-8 w-8 shrink-0 border border-line"
-                    style={{ backgroundColor: hex }}
-                  />
-                  <span className="flex flex-col">
-                    <span className="font-sans text-xs font-medium text-ink">
+              {palette.map(({ id, name, hex, text }) => (
+                <li key={id}>
+                  <button
+                    type="button"
+                    onClick={() => copy(hex)}
+                    aria-label={`Copy ${name} ${hex}`}
+                    className="flex h-24 w-full flex-col justify-end border border-line/60 p-3 text-left transition-transform duration-300 hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-burgundy"
+                    style={{ backgroundColor: hex, color: text }}
+                  >
+                    <span className="font-sans text-[10px] font-semibold uppercase tracking-[0.18em]">
                       {name}
                     </span>
-                    <span className="font-sans text-[10px] uppercase tracking-[0.14em] text-muted">
-                      {hex}
-                    </span>
-                  </span>
+                  </button>
                 </li>
               ))}
             </ul>
@@ -164,6 +180,7 @@ const Press = () => (
       </div>
     </div>
   </section>
-);
+  );
+};
 
 export default Press;
