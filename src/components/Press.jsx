@@ -43,7 +43,7 @@ const Press = () => (
           </div>
         </div>
 
-        <aside className="flex flex-col gap-8 lg:col-span-4">
+        <aside className="lg:col-span-4">
           <dl className="border-t border-line">
             {facts.map(({ id, k, v }) => (
               <div
@@ -57,21 +57,6 @@ const Press = () => (
               </div>
             ))}
           </dl>
-
-          <div className="border border-line p-5">
-            <p className="font-sans text-[10px] font-semibold uppercase tracking-[0.2em] text-muted">
-              Portraits & interviews
-            </p>
-            <p className="mt-2 font-sans text-sm leading-relaxed text-ink/80">
-              High-resolution photographs and comment are available on request.
-            </p>
-            <a
-              href="#contact"
-              className="mt-3 inline-block font-sans text-sm font-medium text-burgundy underline-offset-4 hover:underline"
-            >
-              Request a press pack
-            </a>
-          </div>
         </aside>
       </div>
     </div>
