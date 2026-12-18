@@ -26,11 +26,10 @@ const About = () => {
               and easy to spend time with.
             </p>
             <p>
-              I came to the web through design and writing rather than a computer
-              science degree. The projects here began as sketches, and I&apos;ve
-              learned enough along the way to build what I picture instead of handing
-              it off. That&apos;s the part I love most: an idea becoming something real
-              that other people can pick up and use.
+              The projects here began as sketches, and I&apos;ve learned enough along
+              the way to make what I picture instead of handing it off. That&apos;s the
+              part I love most: an idea becoming something real that other people can
+              pick up and use.
             </p>
             <p>
               I&apos;m always learning something new &mdash; a tool, a better way to

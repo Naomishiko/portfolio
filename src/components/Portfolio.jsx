@@ -88,22 +88,10 @@ const Portfolio = () => {
 
   const trackRef = useRef(null);
   const [paused, setPaused] = useState(false);
-  const [inView, setInView] = useState(false);
 
   useEffect(() => {
     const track = trackRef.current;
-    if (!track || typeof IntersectionObserver === "undefined") return;
-    const observer = new IntersectionObserver(
-      ([entry]) => setInView(entry.isIntersecting),
-      { threshold: 0.35 }
-    );
-    observer.observe(track);
-    return () => observer.disconnect();
-  }, []);
-
-  useEffect(() => {
-    const track = trackRef.current;
-    if (!track || paused || !inView) return;
+    if (!track) return;
     if (window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) return;
 
     const id = window.setInterval(() => {
@@ -111,15 +99,15 @@ const Portfolio = () => {
       const step = slide ? slide.offsetWidth + 24 : track.clientWidth * 0.8;
       const atEnd =
         track.scrollLeft >= track.scrollWidth - track.clientWidth - 8;
-      if (atEnd) {
-        track.scrollTo({ left: 0, behavior: "smooth" });
-      } else {
-        track.scrollBy({ left: step, behavior: "smooth" });
-      }
+      track.scrollTo({
+        left: atEnd ? 0 : track.scrollLeft + step,
+        behavior: "smooth",
+      });
+
     }, 3800);
 
     return () => window.clearInterval(id);
-  }, [paused, inView]);
+  }, [paused]);
 
   const scrollBy = (dir) => {
     const track = trackRef.current;
