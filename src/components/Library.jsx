@@ -14,7 +14,7 @@ const resources = [
   {
     id: 2,
     title: "The Beauty Essentials Collection",
-    format: "Digital bundle \u00b7 printable \u00b7 $24.00",
+    format: "Digital bundle \u00b7 printable \u00b7 $24.99",
     status: "Available",
     href: "#collection",
     cta: "Details",

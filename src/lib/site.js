@@ -1,7 +1,7 @@
 export const EMAIL = "hello@naomistudio.tech";
 export const X_URL = "https://x.com/naomisshiko";
 
-// Checkout link for The Beauty Essentials Collection. Set this to the product
-// URL from Gumroad, Payhip or Etsy; until then the button opens a pre-filled
-// order email.
+// Payhip product URL for The Beauty Essentials Collection, e.g.
+// "https://payhip.com/b/AbCdE". Until it is set, the button opens a pre-filled
+// order email instead of a checkout.
 export const COLLECTION_URL = "";

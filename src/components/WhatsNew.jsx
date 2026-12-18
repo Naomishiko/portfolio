@@ -8,7 +8,7 @@ const entries = [
     when: "Just launched",
     title: "The Beauty Essentials Collection",
     detail:
-      "Planners, journals and trackers for understanding your skin and organising a routine. Instant download, $24.",
+      "Planners, journals and trackers for understanding your skin and organising a routine. Instant download, $24.99.",
     href: "#collection",
     cta: "The collection",
   },

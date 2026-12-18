@@ -57,7 +57,7 @@ const Collection = () => {
             <div className="mt-10 flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
               <div>
                 <p className="font-serif text-4xl font-medium leading-none">
-                  $24.00
+                  $24.99
                 </p>
                 <ul className="mt-3 flex flex-col gap-1">
                   {terms.map((term) => (
@@ -78,9 +78,14 @@ const Collection = () => {
                   : {})}
                 className="inline-flex w-fit items-center gap-3 bg-ivory px-7 py-4 font-sans text-[11px] font-bold uppercase tracking-[0.18em] text-espresso transition-colors duration-300 hover:bg-gold-300"
               >
-                Get the collection
+                Buy now
                 <span aria-hidden="true">&rarr;</span>
               </a>
+              {COLLECTION_URL ? (
+                <p className="mt-3 font-sans text-[10px] uppercase tracking-[0.18em] text-ivory/45">
+                  Secure checkout and instant delivery by Payhip
+                </p>
+              ) : null}
             </div>
           </div>
 
