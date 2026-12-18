@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "./static/css/main.f7257338.css",
-    "main.js": "static/js/main.4a038e2e.js",
+    "main.js": "static/js/main.26001e9b.js",
     "static/media/naomishiko-896.webp": "./static/media/naomishiko-896.1ff9804ea36029f1b480.webp",
     "static/media/cover-1086.webp": "./static/media/cover-1086.cb1afd3e534e165ed96e.webp",
     "static/media/beautyProductDictionary.webp": "./static/media/beautyProductDictionary.87949e94cb183f194b84.webp",
@@ -24,6 +24,6 @@
   },
   "entrypoints": [
     "static/css/main.f7257338.css",
-    "static/js/main.4a038e2e.js"
+    "static/js/main.26001e9b.js"
   ]
 }
