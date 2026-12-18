@@ -9,6 +9,7 @@ import {
   SiJavascript,
   SiMongodb,
   SiNodedotjs,
+  SiNotion,
   SiPython,
   SiReact,
   SiVisualstudiocode,
@@ -28,6 +29,7 @@ const Experience = () => {
     { id: 10, Icon: SiPython, title: "Python", color: "#3776AB" },
     { id: 11, Icon: SiDjango, title: "Django", color: "#092E20" },
     { id: 12, Icon: SiExpress, title: "Express", color: "#000000" },
+    { id: 13, Icon: SiNotion, title: "Notion", color: "#000000" },
   ];
 
   const skills = [

@@ -53,6 +53,11 @@ module.exports = {
         ink: "#0A0206",
         espresso: "#2E0B1A",
         crimson: "#4A0F26",
+        cream: "#FAF5EC",
+        clay: "#AB4824",
+        muted: "#684537",
+        line: "#E5DCD0",
+        cocoa: "#5C3A21",
       },
       fontFamily: {
         signature: ["'Noto Sans Math'", "'Great Vibes'", "cursive"],

@@ -11,7 +11,7 @@ const columns = [
   {
     id: 2,
     heading: "Work",
-    links: ["logos", "toolkit", "reviews"],
+    links: ["book", "toolkit", "reviews"],
   },
   {
     id: 3,
@@ -34,14 +34,14 @@ const Footer = () => {
   };
 
   return (
-    <footer className="w-full bg-ink px-6 py-14 text-cream md:px-10 md:py-20">
+    <footer className="w-full border-t border-line bg-cream px-6 py-14 text-ink md:px-10 md:py-20">
       <div className="mx-auto flex max-w-screen-2xl flex-col">
         <div className="grid w-full grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4">
           <div className="lg:col-span-1">
-            <p className="font-sans text-2xl font-black uppercase tracking-tight text-white">
+            <p className="font-sans text-2xl font-black uppercase tracking-tight text-ink">
               Naomi Studio
             </p>
-            <p className="mt-4 max-w-xs font-sans text-sm leading-relaxed text-cream/70">
+            <p className="mt-4 max-w-xs font-sans text-sm leading-relaxed text-muted">
               Design, code, and a little sparkle. Websites, brand marks, and
               interfaces built with care.
             </p>
@@ -58,7 +58,7 @@ const Footer = () => {
                     <a
                       href={`#${l}`}
                       onClick={(e) => goTo(e, l)}
-                      className="cursor-pointer font-sans text-sm uppercase tracking-[0.12em] text-cream/80 transition-colors hover:text-white"
+                      className="cursor-pointer font-sans text-sm uppercase tracking-[0.12em] text-ink/80 transition-colors hover:text-clay"
                     >
                       {l}
                     </a>
@@ -69,8 +69,8 @@ const Footer = () => {
           ))}
         </div>
 
-        <div className="mt-14 flex flex-col gap-3 border-t border-cream/20 pt-6 sm:flex-row sm:items-center sm:justify-between">
-          <p className="font-sans text-[11px] uppercase tracking-[0.18em] text-cream/60">
+        <div className="mt-14 flex flex-col gap-3 border-t border-line pt-6 sm:flex-row sm:items-center sm:justify-between">
+          <p className="font-sans text-[11px] uppercase tracking-[0.18em] text-muted">
             &copy; {new Date().getFullYear()} Naomi Studio. All rights reserved.
           </p>
         </div>
