@@ -1,0 +1,10 @@
+.note-link {
+  color: #72243d;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  word-break: break-word;
+}
+
+.note-link:hover {
+  text-decoration: none;
+}
