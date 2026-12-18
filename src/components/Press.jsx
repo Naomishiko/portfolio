@@ -1,6 +1,5 @@
 import React from "react";
 import SectionHeading from "./SectionHeading";
-import { EMAIL } from "../lib/site";
 
 const bio = [
   "Naomi Shiko is an entrepreneur and the founder of Naomi Studio, an independent studio working across beauty, technology and innovation. She writes and publishes educational resources for people who choose, sell and formulate beauty products; builds small, complete digital products; and produces children's learning content through Kids Play Club.",
@@ -67,10 +66,10 @@ const Press = () => (
               High-resolution photographs and comment are available on request.
             </p>
             <a
-              href={`mailto:${EMAIL}?subject=Press%20request`}
+              href="#contact"
               className="mt-3 inline-block font-sans text-sm font-medium text-burgundy underline-offset-4 hover:underline"
             >
-              {EMAIL}
+              Request a press pack
             </a>
           </div>
         </aside>

@@ -1,16 +1,12 @@
 import React from "react";
-import { EMAIL, COLLECTION_URL } from "../lib/site";
+import { COLLECTION_URL } from "../lib/site";
 
 const included = ["Planners", "Journals", "Trackers", "Educational resources"];
 
 const terms = ["Instant digital download", "Print at home", "Personal use"];
 
 const Collection = () => {
-  const checkout =
-    COLLECTION_URL ||
-    `mailto:${EMAIL}?subject=${encodeURIComponent(
-      "Order: The Beauty Essentials Collection"
-    )}`;
+  const checkout = COLLECTION_URL || "#contact";
 
   return (
     <section name="collection" className="w-full bg-espresso py-16 text-ivory md:py-24">
@@ -78,7 +74,7 @@ const Collection = () => {
                   : {})}
                 className="inline-flex w-fit items-center gap-3 bg-ivory px-7 py-4 font-sans text-[11px] font-bold uppercase tracking-[0.18em] text-espresso transition-colors duration-300 hover:bg-gold-300"
               >
-                Buy now
+                {COLLECTION_URL ? "Buy now" : "Enquire to order"}
                 <span aria-hidden="true">&rarr;</span>
               </a>
               {COLLECTION_URL ? (

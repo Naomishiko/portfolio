@@ -1,6 +1,5 @@
 import React from "react";
 import SectionHeading from "./SectionHeading";
-import { EMAIL } from "../lib/site";
 
 const engagements = [
   {
@@ -78,12 +77,9 @@ const Partners = () => (
             Start an inquiry
             <span aria-hidden="true">&rarr;</span>
           </a>
-          <a
-            href={`mailto:${EMAIL}`}
-            className="font-sans text-sm text-muted underline-offset-4 hover:text-burgundy hover:underline"
-          >
-            {EMAIL}
-          </a>
+          <p className="font-sans text-sm text-muted">
+            Replies within one business day.
+          </p>
         </div>
       </div>
     </div>
