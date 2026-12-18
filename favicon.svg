@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Naomi Studio monogram">
   <rect width="64" height="64" rx="6" fill="#F6EFE9" />
   <rect x="3.5" y="3.5" width="57" height="57" rx="3.5" fill="none" stroke="#B69B72" stroke-width="1" />
-  <text x="32" y="43" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="500" letter-spacing="-1" fill="#72243D">NS</text>
+  <text x="32" y="43" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="30" font-weight="500" letter-spacing="-1" fill="#72243D">NS</text>
 </svg>

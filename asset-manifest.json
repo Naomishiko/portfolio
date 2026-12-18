@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "./static/css/main.db3451b7.css",
-    "main.js": "./static/js/main.14022a39.js",
+    "main.css": "./static/css/main.ea881d41.css",
+    "main.js": "./static/js/main.9f85653a.js",
     "static/media/naomishiko-896.webp": "./static/media/naomishiko-896.1ff9804ea36029f1b480.webp",
     "static/media/cover-1086.webp": "./static/media/cover-1086.cb1afd3e534e165ed96e.webp",
     "static/media/beautyProductDictionary.webp": "./static/media/beautyProductDictionary.87949e94cb183f194b84.webp",
@@ -10,16 +10,21 @@
     "static/media/naomishiko-448.webp": "./static/media/naomishiko-448.103984c483af8e30fdc1.webp",
     "static/media/arclane.webp": "./static/media/arclane.de62cc52201a30a6f84e.webp",
     "static/media/duespy.webp": "./static/media/duespy.2587a417d1e0065a2709.webp",
+    "static/media/preview-ingredients.webp": "./static/media/preview-ingredients.8acdfb15f40610127bbd.webp",
     "static/media/lebronjamesTrivia.webp": "./static/media/lebronjamesTrivia.ff1c093863698fdaa148.webp",
     "static/media/kidsPlayClub.webp": "./static/media/kidsPlayClub.f1af8acb4bb5ea2aaf73.webp",
+    "static/media/preview-daily-planner.webp": "./static/media/preview-daily-planner.57044dccde673ff6e18a.webp",
+    "static/media/preview-inventory.webp": "./static/media/preview-inventory.c863202d6ac3ac931c5a.webp",
+    "static/media/preview-budget.webp": "./static/media/preview-budget.4415dce6d5fbb58afaf5.webp",
     "static/media/tictac.webp": "./static/media/tictac.95bcc57ca5530b0488e2.webp",
+    "static/media/preview-journal-day.webp": "./static/media/preview-journal-day.b4e6abe223ad9ffc21f1.webp",
     "index.html": "./index.html",
     "static/media/fabric.svg": "./static/media/fabric.2b6ba5cc70d165a0299c.svg",
-    "main.db3451b7.css.map": "./static/css/main.db3451b7.css.map",
-    "main.14022a39.js.map": "./static/js/main.14022a39.js.map"
+    "main.ea881d41.css.map": "./static/css/main.ea881d41.css.map",
+    "main.9f85653a.js.map": "./static/js/main.9f85653a.js.map"
   },
   "entrypoints": [
-    "static/css/main.db3451b7.css",
-    "static/js/main.14022a39.js"
+    "static/css/main.ea881d41.css",
+    "static/js/main.9f85653a.js"
   ]
 }
