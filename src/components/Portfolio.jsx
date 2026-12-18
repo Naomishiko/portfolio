@@ -5,6 +5,7 @@ import tictac from "../assets/portfolio/tictac.jpg";
 import duespy from "../assets/portfolio/duespy.jpg";
 import arclane from "../assets/portfolio/arclane.jpg";
 import beautyProductDictionary from "../assets/portfolio/beautyProductDictionary.jpg";
+import kidsPlayClub from "../assets/portfolio/kidsPlayClub.jpg";
 
 export const BOOK_URL =
   "https://www.lulu.com/shop/naomi-shiko/the-beauty-product-dictionary/paperback/product-rm7r9jn.html";
@@ -69,6 +70,15 @@ const Portfolio = () => {
       tag: "Book",
       fit: "contain",
     },
+    {
+      id: 6,
+      src: kidsPlayClub,
+      title: "kids play club",
+      desc: "Nursery rhymes & learning songs",
+      url: "https://www.youtube.com/@kidsplayclubb",
+      cta: "Watch",
+      tag: "YouTube",
+    },
   ];
 
   const slides = portfolios;
@@ -119,7 +129,7 @@ const Portfolio = () => {
                     <p className="font-sans text-lg font-bold uppercase tracking-tight text-ink">
                       {title}
                     </p>
-                    <Stars value={rating} />
+                    {typeof rating === "number" && <Stars value={rating} />}
                   </div>
                   <p className="mt-1 font-sans text-sm font-normal text-muted">
                     {desc}
