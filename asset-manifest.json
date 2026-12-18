@@ -1,22 +1,23 @@
 {
   "files": {
-    "main.css": "./static/css/main.1f2f3483.css",
-    "main.js": "./static/js/main.a2d70125.js",
-    "static/media/naomishiko.png": "./static/media/naomishiko.36d21545cb6c92ff2d62.png",
-    "static/media/glitter.png": "./static/media/glitter.ad0f5b235ca0db4da7fb.png",
-    "static/media/beautyProductDictionary.jpg": "./static/media/beautyProductDictionary.ec1de090848dd4d4ddf9.jpg",
-    "static/media/duespy.jpg": "./static/media/duespy.fc6551631d369249338e.jpg",
-    "static/media/arclane.jpg": "./static/media/arclane.87a649ba89271ccec017.jpg",
-    "static/media/lebronjamesTrivia.jpg": "./static/media/lebronjamesTrivia.36a3a2dbd785be9d7c9a.jpg",
-    "static/media/kidsPlayClub.jpg": "./static/media/kidsPlayClub.7899ec98b02de4f7bb9e.jpg",
-    "static/media/tictac.jpg": "./static/media/tictac.dc33886d7d26039bb28d.jpg",
+    "main.css": "./static/css/main.cb94b585.css",
+    "main.js": "./static/js/main.c5e113d9.js",
+    "static/media/naomishiko-896.webp": "./static/media/naomishiko-896.1ff9804ea36029f1b480.webp",
+    "static/media/beautyProductDictionary.webp": "./static/media/beautyProductDictionary.87949e94cb183f194b84.webp",
+    "static/media/glitter.webp": "./static/media/glitter.f66d288bd9d57f882457.webp",
+    "static/media/naomishiko-448.webp": "./static/media/naomishiko-448.103984c483af8e30fdc1.webp",
+    "static/media/arclane.webp": "./static/media/arclane.de62cc52201a30a6f84e.webp",
+    "static/media/duespy.webp": "./static/media/duespy.2587a417d1e0065a2709.webp",
+    "static/media/lebronjamesTrivia.webp": "./static/media/lebronjamesTrivia.ff1c093863698fdaa148.webp",
+    "static/media/kidsPlayClub.webp": "./static/media/kidsPlayClub.f1af8acb4bb5ea2aaf73.webp",
+    "static/media/tictac.webp": "./static/media/tictac.95bcc57ca5530b0488e2.webp",
     "static/media/fabric.svg": "./static/media/fabric.2b6ba5cc70d165a0299c.svg",
     "index.html": "./index.html",
-    "main.1f2f3483.css.map": "./static/css/main.1f2f3483.css.map",
-    "main.a2d70125.js.map": "./static/js/main.a2d70125.js.map"
+    "main.cb94b585.css.map": "./static/css/main.cb94b585.css.map",
+    "main.c5e113d9.js.map": "./static/js/main.c5e113d9.js.map"
   },
   "entrypoints": [
-    "static/css/main.1f2f3483.css",
-    "static/js/main.a2d70125.js"
+    "static/css/main.cb94b585.css",
+    "static/js/main.c5e113d9.js"
   ]
 }
