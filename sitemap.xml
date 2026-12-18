@@ -7,6 +7,72 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://www.naomistudio.tech/journal/from-a-coding-portfolio-to-a-brand-without-boundaries/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.naomistudio.tech/journal/i-learned-to-code-before-ai/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.naomistudio.tech/journal/is-learning-to-code-still-worth-it-in-2026/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.naomistudio.tech/journal/why-id-choose-a-20-skincare-product-over-a-50-one/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.naomistudio.tech/journal/your-skin-might-not-need-another-product/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.naomistudio.tech/journal/the-money-is-just-the-icing-on-the-cake/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.naomistudio.tech/journal/i-started-looking-for-passive-income-and-found-something-more/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.naomistudio.tech/journal/understanding-your-skincare-ingredients/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.naomistudio.tech/journal/what-a-product-dictionary-is-for/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.naomistudio.tech/journal/designing-for-the-first-thirty-seconds/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.naomistudio.tech/collaborate.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.naomistudio.tech/privacy.html</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>yearly</changefreq>
@@ -17,5 +83,35 @@
     <lastmod>2026-12-18</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.naomistudio.tech/digital-download-policy.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.naomistudio.tech/arclane/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.naomistudio.tech/duespy/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.naomistudio.tech/lebron/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.naomistudio.tech/tictac/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
   </url>
 </urlset>

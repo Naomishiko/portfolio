@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
+# Block nothing: all public pages are intended to be indexed.
 Sitemap: https://www.naomistudio.tech/sitemap.xml
