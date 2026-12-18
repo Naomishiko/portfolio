@@ -25,6 +25,19 @@ React (CRA) + Tailwind portfolio. Live site: https://www.naomistudio.tech
    git push -f origin gh-pages
    ```
 
+## Assets
+
+- Images ship as **WebP** at roughly 2x their display size. Regenerate with PIL,
+  never by committing the original multi-MB PNG/JPG.
+- The hero portrait has two widths (`naomishiko-448.webp`, `naomishiko-896.webp`)
+  used through `srcSet`.
+- `public/og-image.jpg` (1200x630) is the social preview; it is composed from the
+  book cover and the palette in `tailwind.config.js`.
+- Favicons come from `public/naomistudio-logo.png` (cream background, monogram
+  centred). `favicon.ico` must contain 16, 32 and 48 px frames.
+- Headings: one `h1` (hero), `h2` per section, `h3` for cards. Section titles are
+  headings, not styled paragraphs.
+
 ## Notes
 
 - Keep `public/ugc.mp4` small (< ~10 MB). It is referenced relatively as `ugc.mp4`.
