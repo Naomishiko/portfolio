@@ -1,5 +1,6 @@
 import React from "react";
-import naomishiko from "../assets/naomishiko.png";
+import naomishiko896 from "../assets/naomishiko-896.webp";
+import naomishiko448 from "../assets/naomishiko-448.webp";
 
 const stats = [
   { id: 1, value: "6+", label: "Projects shipped" },
@@ -18,9 +19,9 @@ const Home = () => {
           <p className="font-sans text-[15.94px] font-bold uppercase tracking-[0.12em] text-clay sm:tracking-[0.24em]">
             Designer, Author &amp; Creator
           </p>
-          <p className="mt-4 font-sans text-4xl font-black uppercase leading-[1.02] tracking-tight text-ink sm:text-5xl md:text-6xl">
+          <h1 className="mt-4 font-sans text-4xl font-black uppercase leading-[1.02] tracking-tight text-ink sm:text-5xl md:text-6xl">
             Hello, I&apos;m Naomi
-          </p>
+          </h1>
           <p className="mt-6 max-w-xl font-sans text-xl font-bold uppercase leading-[1.1] tracking-tight text-ink sm:text-2xl md:text-3xl">
             Design, stories, and a little sparkle.
           </p>
@@ -49,8 +50,13 @@ const Home = () => {
 
         <div className="flex flex-1 justify-center md:justify-end">
           <img
-            src={naomishiko}
-            alt="Naomi"
+            src={naomishiko896}
+            srcSet={`${naomishiko448} 448w, ${naomishiko896} 896w`}
+            sizes="(min-width: 768px) 28rem, 100vw"
+            alt="Naomi Shiko"
+            width={896}
+            height={770}
+            decoding="async"
             className="aspect-square w-full max-w-md rounded-full object-cover object-top md:max-w-[28rem]"
           />
         </div>

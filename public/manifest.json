@@ -1,6 +1,6 @@
 {
-  "short_name": "Naomi",
-  "name": "Naomi Portfolio",
+  "short_name": "Naomi Shiko",
+  "name": "Naomi Shiko",
   "icons": [
     {
       "src": "favicon.ico",
@@ -20,6 +20,6 @@
   ],
   "start_url": ".",
   "display": "standalone",
-  "theme_color": "#E67BA3",
-  "background_color": "#FDF3F7"
+  "theme_color": "#FAF5EC",
+  "background_color": "#FAF5EC"
 }

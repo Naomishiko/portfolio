@@ -1,5 +1,5 @@
 import React from "react";
-import cover from "../assets/portfolio/beautyProductDictionary.jpg";
+import cover from "../assets/portfolio/beautyProductDictionary.webp";
 import { BOOK_URL } from "./Portfolio";
 
 const contents = [
@@ -16,9 +16,9 @@ const Book = () => {
         <p className="font-sans text-[11px] font-bold uppercase tracking-[0.24em] text-clay">
           Book
         </p>
-        <p className="mt-3 font-sans text-4xl font-black uppercase tracking-tight text-ink sm:text-5xl md:text-6xl">
+        <h2 className="mt-3 font-sans text-4xl font-black uppercase tracking-tight text-ink sm:text-5xl md:text-6xl">
           My Book
-        </p>
+        </h2>
         <div className="mt-6 h-px w-full bg-ink" />
         <p className="mt-6 font-sans text-sm font-medium uppercase tracking-[0.18em] text-muted">
           Beauty made clear. Skincare made simple.
@@ -29,6 +29,10 @@ const Book = () => {
             <img
               src={cover}
               alt="Cover of The Beauty Product Dictionary by Naomi Shiko"
+              width={600}
+              height={900}
+              loading="lazy"
+              decoding="async"
               className="w-full max-w-xs border border-line shadow-[0_18px_40px_-22px_rgba(95,69,15,0.75)]"
             />
           </figure>

@@ -1,5 +1,5 @@
 import React from "react";
-import tile from "../assets/portfolio/kidsPlayClub.jpg";
+import tile from "../assets/portfolio/kidsPlayClub.webp";
 import { CHANNEL_URL } from "./Portfolio";
 
 const contents = [
@@ -16,9 +16,9 @@ const Channel = () => {
         <p className="font-sans text-[11px] font-bold uppercase tracking-[0.24em] text-clay">
           YouTube
         </p>
-        <p className="mt-3 font-sans text-4xl font-black uppercase tracking-tight text-ink sm:text-5xl md:text-6xl">
+        <h2 className="mt-3 font-sans text-4xl font-black uppercase tracking-tight text-ink sm:text-5xl md:text-6xl">
           Kids Play Club
-        </p>
+        </h2>
         <div className="mt-6 h-px w-full bg-ink" />
         <p className="mt-6 font-sans text-sm font-medium uppercase tracking-[0.18em] text-muted">
           Screen time that earns its keep.
@@ -29,6 +29,10 @@ const Channel = () => {
             <img
               src={tile}
               alt="Kids Play Club channel artwork"
+              width={720}
+              height={405}
+              loading="lazy"
+              decoding="async"
               className="w-full border border-line shadow-[0_18px_40px_-22px_rgba(95,69,15,0.75)]"
             />
           </figure>

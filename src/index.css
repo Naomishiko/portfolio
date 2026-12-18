@@ -42,7 +42,7 @@
     inset: 0;
     z-index: -25;
     pointer-events: none;
-    background-image: url("./assets/glitter.png");
+    background-image: url("./assets/glitter.webp");
     background-size: 320px 214px;
     background-repeat: repeat;
     mix-blend-mode: soft-light;

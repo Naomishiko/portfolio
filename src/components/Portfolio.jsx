@@ -1,11 +1,11 @@
 import React, { useEffect, useRef } from "react";
 import { FaChevronLeft, FaChevronRight } from "react-icons/fa";
-import lebronjamesTrivia from "../assets/portfolio/lebronjamesTrivia.jpg";
-import tictac from "../assets/portfolio/tictac.jpg";
-import duespy from "../assets/portfolio/duespy.jpg";
-import arclane from "../assets/portfolio/arclane.jpg";
-import beautyProductDictionary from "../assets/portfolio/beautyProductDictionary.jpg";
-import kidsPlayClub from "../assets/portfolio/kidsPlayClub.jpg";
+import lebronjamesTrivia from "../assets/portfolio/lebronjamesTrivia.webp";
+import tictac from "../assets/portfolio/tictac.webp";
+import duespy from "../assets/portfolio/duespy.webp";
+import arclane from "../assets/portfolio/arclane.webp";
+import beautyProductDictionary from "../assets/portfolio/beautyProductDictionary.webp";
+import kidsPlayClub from "../assets/portfolio/kidsPlayClub.webp";
 
 export const CHANNEL_URL =
   "https://www.youtube.com/@kidsplayclubb";
@@ -132,9 +132,9 @@ const Portfolio = () => {
   return (
     <div name="website" className="w-full bg-white py-16 md:py-24">
       <div className="mx-auto flex max-w-screen-2xl flex-col px-6 md:px-10">
-        <p className="font-sans text-4xl font-black uppercase tracking-tight text-clay sm:text-5xl md:text-6xl">
+        <h2 className="font-sans text-4xl font-black uppercase tracking-tight text-clay sm:text-5xl md:text-6xl">
           Website
-        </p>
+        </h2>
         <div className="mt-6 h-px w-full bg-ink" />
         <p className="mt-6 font-sans text-sm font-bold uppercase tracking-[0.18em] text-clay">
           A few things I&apos;ve built
@@ -159,16 +159,16 @@ const Portfolio = () => {
                     fit === "contain" ? " work-slide__media--contain" : ""
                   }`}
                 >
-                  <img src={src} alt={title} />
+                  <img src={src} alt={title} loading="lazy" decoding="async" />
                   <span className="badge badge--accent absolute left-3 top-3">
                     {tag}
                   </span>
                 </div>
                 <div className="work-slide__body">
                   <div className="flex items-start justify-between gap-3">
-                    <p className="font-sans text-lg font-bold uppercase tracking-tight text-ink">
+                    <h3 className="font-sans text-lg font-bold uppercase tracking-tight text-ink">
                       {title}
-                    </p>
+                    </h3>
                     {typeof rating === "number" && <Stars value={rating} />}
                   </div>
                   <p className="mt-1 font-sans text-sm font-normal text-muted">

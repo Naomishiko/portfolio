@@ -47,9 +47,9 @@ const Experience = () => {
         <p className="gold-text font-sans text-[11px] font-bold uppercase tracking-[0.24em]">
           Tech stack
         </p>
-        <p className="gold-text mt-3 font-sans text-4xl font-black uppercase tracking-tight sm:text-5xl md:text-6xl">
+        <h2 className="gold-text mt-3 font-sans text-4xl font-black uppercase tracking-tight sm:text-5xl md:text-6xl">
           Toolkit
-        </p>
+        </h2>
         <div className="mt-6 h-px w-full bg-ink" />
         <p className="gold-text mt-6 font-sans text-sm font-bold uppercase tracking-[0.18em]">
           Tools and technologies I work with
