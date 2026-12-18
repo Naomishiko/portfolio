@@ -46,9 +46,13 @@ const Book = () => {
               beauty terminology
             </p>
             <p className="mt-6 font-sans text-base leading-relaxed text-ink/85 md:text-lg">
-              Everything on the label, explained. Ingredients, product types, routines
-              and the terminology that gets thrown around in beauty, all defined in
-              plain English, with the common misconceptions cleared up along the way.
+              The beauty aisle can feel overwhelming. From hyaluronic acid and retinol
+              to cleansers, serums, and sunscreen, skincare comes with a language of its
+              own.
+            </p>
+            <p className="mt-4 font-sans text-base leading-relaxed text-ink/85 md:text-lg">
+              The Beauty Product Dictionary makes skincare easier to understand, whether
+              you&apos;re a complete beginner or a passionate beauty enthusiast.
             </p>
 
             <ul className="mt-6 grid grid-cols-1 gap-2 font-sans text-sm text-ink/85 sm:grid-cols-2">
