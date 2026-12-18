@@ -7,6 +7,7 @@ const inquiries = [
   "Strategic partnership",
   "Publishing opportunity",
   "Creative collaboration",
+  "Research & development",
   "Press & media",
   "Something else",
 ];

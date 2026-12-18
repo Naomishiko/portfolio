@@ -6,7 +6,7 @@ import { scrollToSection } from "../lib/scrollToSection";
 const stats = [
   { id: 1, value: "6+", label: "Projects shipped" },
   { id: 2, value: "5.0", label: "Average review" },
-  { id: 3, value: "1", label: "Book published" },
+  { id: 3, value: "2", label: "Titles published" },
 ];
 
 const Home = () => {
