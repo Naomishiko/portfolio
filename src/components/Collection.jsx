@@ -118,7 +118,7 @@ const Collection = () => {
                   New files added
                 </p>
                 <p className="mt-1 font-sans text-[10px] font-semibold uppercase tracking-[0.22em] text-ivory/55">
-                  Ultimate_Skincare_Bundle.pdf
+                  Ultimate Skincare Bundle
                 </p>
               </div>
             </div>
