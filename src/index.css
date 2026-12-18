@@ -268,26 +268,21 @@
   outline: none;
 }
 
-/* ---- Metallic gold nav buttons (after tomhermans) ---- */
+/* ---- Nav links ---- */
 .nav-gold-btn {
   display: inline-block;
-  background: #fff2f8;
+  background: transparent;
   color: #7a5200;
   border: 0;
-  border-radius: 8px;
-  box-shadow:
-    inset 0 0 0 2px #c09a2c,
-    0 2px 8px rgba(95, 69, 15, 0.18);
-  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+  border-radius: 0;
+  box-shadow: none;
+  transition: color 0.2s ease;
 }
 
 .nav-gold-btn:hover,
 .nav-gold-btn:focus-visible {
-  transform: translateY(-1px);
-  background: #fff0d8;
-  box-shadow:
-    inset 0 0 0 2px #9c7c20,
-    0 5px 14px rgba(95, 69, 15, 0.3);
+  color: #ab4824;
+  box-shadow: none;
 }
 
 /* ---- Side mail tab (matches the Get In Touch button) ---- */
