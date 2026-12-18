@@ -61,7 +61,7 @@ const Home = () => {
               <div key={id}>
                 <dt className="sr-only">{label}</dt>
                 <dd>
-                  <span className="block font-serif text-3xl font-medium text-ink md:text-4xl">
+                  <span className="block font-sans text-2xl font-semibold tabular-nums text-ink md:text-3xl">
                     {value}
                   </span>
                   <span className="mt-1 block font-sans text-[10px] font-semibold uppercase tracking-[0.16em] text-muted">

@@ -1,5 +1,12 @@
 import React from "react";
+import { FaYoutube, FaBookOpen } from "react-icons/fa";
 import { scrollToSection } from "../lib/scrollToSection";
+import { BOOK_URL, CHANNEL_URL } from "./Portfolio";
+
+const elsewhere = [
+  { id: 1, label: "YouTube", href: CHANNEL_URL, Icon: FaYoutube },
+  { id: 2, label: "Lulu", href: BOOK_URL, Icon: FaBookOpen },
+];
 
 const columns = [
   {
@@ -10,7 +17,7 @@ const columns = [
   {
     id: 2,
     heading: "Work",
-    links: ["technology", "studio", "journal"],
+    links: ["technology", "studio", "channel"],
   },
   {
     id: 3,
@@ -37,6 +44,21 @@ const Footer = () => {
               Beauty, technology and innovation. Books, products and digital
               experiences built with care.
             </p>
+            <ul className="mt-6 flex items-center gap-4">
+              {elsewhere.map(({ id, label, href, Icon }) => (
+                <li key={id}>
+                  <a
+                    href={href}
+                    target="_blank"
+                    rel="noreferrer"
+                    aria-label={label}
+                    className="flex h-9 w-9 items-center justify-center border border-line text-ink transition-colors hover:border-gold-400 hover:text-burgundy"
+                  >
+                    <Icon aria-hidden="true" />
+                  </a>
+                </li>
+              ))}
+            </ul>
           </div>
 
           {columns.map(({ id, heading, links }) => (

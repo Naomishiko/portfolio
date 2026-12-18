@@ -11,7 +11,7 @@ const NavBar = () => {
     { id: 3, link: "books", label: "publishing" },
     { id: 4, link: "technology", label: "the lab" },
     { id: 5, link: "studio", label: "selected work" },
-    { id: 6, link: "journal", label: "the journal" },
+    { id: 6, link: "channel", label: "the channel" },
     { id: 7, link: "contact", label: "let's connect" },
   ];
 

@@ -6,7 +6,9 @@ import NavBar from "./components/NavBar";
 import Portfolio, { techProjects, studioProjects } from "./components/Portfolio";
 import Reviews from "./components/Reviews";
 import Book from "./components/Book";
-import Journal from "./components/Journal";
+import Channel from "./components/Channel";
+import Studio from "./components/Studio";
+import Newsletter from "./components/Newsletter";
 import Footer from "./components/Footer";
 
 function App() {
@@ -30,8 +32,10 @@ function App() {
           eyebrow="Play, stories and sound"
           items={studioProjects}
         />
-        <Journal />
+        <Channel />
+        <Studio />
         <Reviews />
+        <Newsletter />
         <Contact />
         <Footer />
       </div>

@@ -13,10 +13,10 @@ const Contact = () => {
     <div name="contact" className="w-full bg-white py-16 md:py-24">
       <div className="mx-auto flex w-full max-w-screen-2xl flex-col px-6 md:px-10">
         <p className="font-sans text-[11px] font-bold uppercase tracking-[0.24em] text-clay">
-          Contact
+          Inquiries
         </p>
         <h2 className="mt-3 font-serif text-5xl font-semibold leading-[1.05] tracking-tight text-ink sm:text-5xl md:text-6xl">
-          Let&apos;s talk
+          Let&apos;s Connect
         </h2>
         <div className="mt-6 h-px w-full bg-ink" />
         <p className="mt-6 font-sans text-sm font-bold uppercase tracking-[0.18em] text-clay">
