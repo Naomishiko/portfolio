@@ -1,7 +1,7 @@
 import React from "react";
 import { COLLECTION_URL } from "../lib/site";
-
-const included = ["Planners", "Journals", "Trackers", "Educational resources"];
+import coverLarge from "../assets/collection/cover-1086.webp";
+import coverSmall from "../assets/collection/cover-724.webp";
 
 const terms = ["Instant digital download", "Print at home", "Personal use"];
 
@@ -16,7 +16,7 @@ const Collection = () => {
             <p className="font-sans text-[11px] font-bold uppercase tracking-[0.24em] text-gold-300">
               New from the studio
             </p>
-            <h2 className="mt-4 font-serif text-5xl font-medium leading-[1.02] tracking-tight sm:text-5xl md:text-6xl">
+            <h2 className="mt-4 font-serif text-4xl font-medium leading-[1.04] tracking-tight md:text-5xl">
               The Beauty Essentials Collection
             </h2>
             <p className="mt-4 font-sans text-[11px] font-semibold uppercase tracking-[0.24em] text-ivory/60">
@@ -34,21 +34,6 @@ const Collection = () => {
               manage your beauty spending and make more informed skincare
               choices.
             </p>
-
-            <p className="mt-8 font-serif text-3xl font-medium italic leading-snug text-gold-300 md:text-4xl">
-              Understand. Organize. Glow.
-            </p>
-
-            <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-2">
-              {included.map((item) => (
-                <li
-                  key={item}
-                  className="font-sans text-[10px] font-semibold uppercase tracking-[0.2em] text-ivory/55"
-                >
-                  {item}
-                </li>
-              ))}
-            </ul>
 
             <div className="mt-10 flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
               <div>
@@ -86,40 +71,17 @@ const Collection = () => {
           </div>
 
           <div className="lg:col-span-5">
-            <div className="relative flex aspect-[3/4] w-full flex-col justify-between overflow-hidden border border-gold-400/40 bg-burgundy p-8 md:p-10">
-              <span
-                aria-hidden="true"
-                className="pointer-events-none absolute inset-3 border border-gold-300/25"
-              />
-              <div className="relative">
-                <p className="font-sans text-[10px] font-semibold uppercase tracking-[0.26em] text-gold-300">
-                  Naomi Studio
-                </p>
-                <p className="mt-6 font-serif text-3xl font-medium leading-[1.1] tracking-tight text-ivory md:text-4xl">
-                  The Beauty Essentials Collection
-                </p>
-              </div>
-
-              <div className="relative flex flex-1 items-center justify-center">
-                <p className="text-center font-sans text-[10px] font-semibold uppercase leading-loose tracking-[0.3em] text-ivory/45">
-                  Planners
-                  <span className="mx-3 text-gold-300/60">&middot;</span>
-                  Journals
-                  <span className="mx-3 text-gold-300/60">&middot;</span>
-                  Trackers
-                </p>
-              </div>
-
-              <div className="relative">
-                <div className="mb-5 h-px w-12 bg-gold-300" />
-                <p className="font-serif text-lg italic leading-snug text-ivory/85">
-                  Understand. Organize. Glow.
-                </p>
-                <p className="mt-6 font-sans text-[10px] font-semibold uppercase tracking-[0.22em] text-ivory/60">
-                  Ultimate Skincare Bundle
-                </p>
-              </div>
-            </div>
+            <img
+              src={coverLarge}
+              srcSet={`${coverSmall} 724w, ${coverLarge} 1086w`}
+              sizes="(min-width: 1024px) 40vw, 92vw"
+              width={1086}
+              height={1448}
+              alt="Cover of The Beauty Essentials Collection by Naomi Studio, burgundy with gold lettering, listing planners, journals and trackers."
+              loading="lazy"
+              decoding="async"
+              className="h-auto w-full shadow-[0_36px_70px_-40px_rgba(0,0,0,0.75)]"
+            />
           </div>
         </div>
       </div>
