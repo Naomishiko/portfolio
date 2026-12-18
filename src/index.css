@@ -320,8 +320,8 @@
   gap: 1.5rem;
   overflow-x: auto;
   padding-bottom: 0.5rem;
-  scroll-snap-type: x mandatory;
-  scroll-behavior: smooth;
+  scroll-snap-type: none;
+  scroll-behavior: auto;
   scrollbar-width: none;
   -ms-overflow-style: none;
   cursor: grab;

@@ -20,6 +20,8 @@ const Stars = ({ value }) => (
   </span>
 );
 
+const DRIFT_PX_PER_MS = 0.034;
+
 const Portfolio = () => {
   const portfolios = [
     {
@@ -91,23 +93,32 @@ const Portfolio = () => {
 
   useEffect(() => {
     const track = trackRef.current;
-    if (!track) return;
+    if (!track || paused) return;
     if (window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) return;
 
-    const id = window.setInterval(() => {
-      const slide = track.querySelector(".work-slide");
-      const step = slide ? slide.offsetWidth + 24 : track.clientWidth * 0.8;
-      const atEnd =
-        track.scrollLeft >= track.scrollWidth - track.clientWidth - 8;
-      track.scrollTo({
-        left: atEnd ? 0 : track.scrollLeft + step,
-        behavior: "smooth",
-      });
+    const first = track.children[0];
+    const firstClone = track.children[slides.length];
+    const loopWidth =
+      first && firstClone
+        ? firstClone.offsetLeft - first.offsetLeft
+        : track.scrollWidth / 2;
 
-    }, 3800);
+    let frame;
+    let previous = performance.now();
 
-    return () => window.clearInterval(id);
-  }, [paused]);
+    const step = (now) => {
+      const elapsed = now - previous;
+      previous = now;
+      track.scrollLeft += elapsed * DRIFT_PX_PER_MS;
+      if (loopWidth > 0 && track.scrollLeft >= loopWidth) {
+        track.scrollLeft -= loopWidth;
+      }
+      frame = requestAnimationFrame(step);
+    };
+
+    frame = requestAnimationFrame(step);
+    return () => cancelAnimationFrame(frame);
+  }, [paused, slides.length]);
 
   const scrollBy = (dir) => {
     const track = trackRef.current;
@@ -138,13 +149,17 @@ const Portfolio = () => {
             onBlur={() => setPaused(false)}
             onTouchStart={() => setPaused(true)}
           >
-            {slides.map(({ id, src, title, desc, url, cta, rating, tag, fit }, i) => (
+            {[...slides, ...slides].map(({ id, src, title, desc, url, cta, rating, tag, fit }, i) => {
+              const clone = i >= slides.length;
+              return (
               <a
                 key={`${id}-${i}`}
                 href={url}
                 target="_blank"
                 rel="noreferrer"
                 className="work-slide"
+                aria-hidden={clone || undefined}
+                tabIndex={clone ? -1 : undefined}
               >
                 <div
                   className={`work-slide__media${
@@ -172,7 +187,8 @@ const Portfolio = () => {
                   </span>
                 </div>
               </a>
-            ))}
+              );
+            })}
           </div>
         </div>
 

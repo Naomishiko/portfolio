@@ -29,8 +29,10 @@ test("the book card links to its Lulu store page", () => {
 test("the YouTube channel card links to the channel", () => {
   render(<Portfolio />);
 
-  const link = screen.getByRole("link", { name: /kids play club/i });
+  const links = screen.getAllByRole("link", { name: /kids play club/i });
 
-  expect(link.getAttribute("href")).toBe("https://www.youtube.com/@kidsplayclubb");
-  expect(link.textContent).toContain("Nursery rhymes");
+  links.forEach((link) => {
+    expect(link.getAttribute("href")).toBe("https://www.youtube.com/@kidsplayclubb");
+    expect(link.textContent).toContain("Nursery rhymes");
+  });
 });
