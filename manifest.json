@@ -1,11 +1,13 @@
 {
-  "short_name": "Naomi Shiko",
-  "name": "Naomi Shiko",
+  "short_name": "Naomi Studio",
+  "name": "Naomi Studio",
+  "description": "Beauty, technology and innovation. Books, educational resources and digital products.",
   "icons": [
     {
-      "src": "favicon.ico",
-      "sizes": "64x64 32x32 24x24 16x16",
-      "type": "image/x-icon"
+      "src": "favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "any"
     },
     {
       "src": "logo192.png",
@@ -20,6 +22,6 @@
   ],
   "start_url": ".",
   "display": "standalone",
-  "theme_color": "#FAF5EC",
-  "background_color": "#FAF5EC"
+  "theme_color": "#F6EFE9",
+  "background_color": "#F6EFE9"
 }

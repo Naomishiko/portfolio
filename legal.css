@@ -1,0 +1,128 @@
+:root {
+  --ivory: #f6efe9;
+  --ink: #242424;
+  --burgundy: #72243d;
+  --gold: #b69b72;
+  --muted: #5f5a56;
+  --line: #e4d9d2;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--ivory);
+  color: var(--ink);
+  font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; }
+
+.wrap {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.top {
+  border-bottom: 1px solid var(--line);
+  background: #fff;
+}
+
+.top .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 68px;
+}
+
+.wordmark {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 22px;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+}
+
+.back {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--burgundy);
+}
+
+.back:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+main { padding: 72px 0 96px; }
+
+.eyebrow {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--burgundy);
+  margin: 0 0 16px;
+}
+
+h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(36px, 6vw, 56px);
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  margin: 0 0 20px;
+}
+
+h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.25;
+  margin: 44px 0 12px;
+}
+
+.updated {
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0 0 32px;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--ink);
+  margin: 28px 0 36px;
+}
+
+p, li { color: #3b3733; }
+
+ul { padding-left: 20px; }
+
+li { margin: 8px 0; }
+
+.note {
+  border-left: 2px solid var(--gold);
+  padding-left: 18px;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+footer {
+  border-top: 1px solid var(--line);
+  padding: 28px 0 40px;
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+footer .wrap { display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; }
+
+footer a { text-decoration: none; }
+
+footer a:hover { color: var(--burgundy); }
