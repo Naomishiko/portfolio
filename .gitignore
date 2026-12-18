@@ -25,3 +25,6 @@ yarn-error.log*
 # paid product files stay out of version control
 *.pdf
 !public/resume.pdf
+
+# temporary uploads from the studio
+uploads/
