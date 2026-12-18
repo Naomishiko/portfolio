@@ -1,74 +1,57 @@
 import React from "react";
 import naomishiko from "../assets/naomishiko.png";
-import { Link } from "react-scroll";
 
-
-const RING_TEXT = "HELLO, I'M NAOMI";
-const RING_SECTORS = 30;
-
-const TextRing = () => {
-  const chars = Array.from({ length: RING_SECTORS }, (_, i) =>
-    i < RING_TEXT.length ? RING_TEXT[i] : ""
-  );
-
-  return (
-    <div className="text-ring" aria-label={RING_TEXT} role="img">
-      {[0, 1].map((ring) => (
-        <div className="text-ring__ring" key={ring}>
-          {chars.map((ch, i) => (
-            <div
-              className="text-ring__sector"
-              style={{ "--i": i }}
-              key={i}
-              aria-hidden="true"
-            >
-              {ch}
-            </div>
-          ))}
-        </div>
-      ))}
-    </div>
-  );
-};
-
+const stats = [
+  { id: 1, value: "6+", label: "Projects shipped" },
+  { id: 2, value: "5.0", label: "Average review" },
+  { id: 3, value: "100%", label: "Client satisfaction" },
+];
 
 const Home = () => {
   return (
     <div
       name="home"
-      className="relative w-full overflow-hidden bg-transparent md:min-h-screen"
+      className="relative w-full overflow-hidden bg-cream md:min-h-screen"
     >
-      <div className="pointer-events-none absolute -top-40 right-[-6rem] h-[30rem] w-[30rem] gold-glow" />
-      <div className="pointer-events-none absolute bottom-[-6rem] left-[-6rem] h-[24rem] w-[24rem] blush-glow opacity-60" />
-
-      <div className="relative mx-auto flex w-full max-w-screen-2xl flex-col items-center justify-center gap-8 px-6 md:px-10 pb-10 pt-24 md:min-h-screen md:flex-row md:gap-16 md:py-0">
-        <div className="flex flex-col justify-center text-center md:text-left">
-          <h2 className="sr-only">Hello, I&apos;m Naomi</h2>
-          <TextRing />
-          <p className="mt-6 max-w-lg font-sans text-xl font-light text-ink/95 sm:text-2xl md:text-[1.75rem]">
+      <div className="relative mx-auto flex w-full max-w-screen-2xl flex-col items-center justify-center gap-10 px-6 pb-16 pt-24 md:min-h-screen md:flex-row md:gap-20 md:px-10 md:py-0">
+        <div className="flex flex-1 flex-col justify-center text-center md:text-left">
+          <p className="font-sans text-[15.94px] font-bold uppercase tracking-[0.12em] text-clay sm:tracking-[0.24em]">
+            Creative Developer &amp; Designer
+          </p>
+          <p className="mt-4 font-sans text-4xl font-black uppercase leading-[1.02] tracking-tight text-ink sm:text-5xl md:text-6xl">
+            Hello, I&apos;m Naomi
+          </p>
+          <p className="mt-6 max-w-xl font-sans text-xl font-bold uppercase leading-[1.1] tracking-tight text-ink sm:text-2xl md:text-3xl">
             Design, code, and a little sparkle.
           </p>
+          <p className="mt-5 max-w-lg font-sans text-base leading-relaxed text-muted md:text-lg">
+            I build websites and brand marks that feel considered from the first
+            pixel to the final interaction.
+          </p>
 
-          <div className="home-cta">
-            <Link
-              to="portfolio"
-              smooth
-              duration={500}
-              className="gold-shine-btn cursor-pointer"
-            >
-              <span>View Portfolio</span>
-            </Link>
-          </div>
+          <dl className="mt-10 grid w-full max-w-md grid-cols-3 gap-4 border-t border-line pt-6">
+            {stats.map(({ id, value, label }) => (
+              <div key={id}>
+                <dt className="sr-only">{label}</dt>
+                <dd>
+                  <span className="block font-sans text-2xl font-black text-ink md:text-3xl">
+                    {value}
+                  </span>
+                  <span className="mt-1 block font-sans text-[10px] font-semibold uppercase tracking-[0.16em] text-muted">
+                    {label}
+                  </span>
+                </dd>
+              </div>
+            ))}
+          </dl>
         </div>
 
-        <div className="relative xl:translate-x-[30%]">
-          <div className="rounded-full border-2 border-gold-500 bg-white p-3 shadow-[0_12px_28px_-12px_rgba(95,69,15,0.7)]">
-            <img
-              src={naomishiko}
-              alt="Naomi"
-              className="aspect-square w-72 rounded-full object-cover object-top sm:w-[22rem] md:w-[28rem]"
-            />
-          </div>
+        <div className="flex flex-1 justify-center md:justify-end">
+          <img
+            src={naomishiko}
+            alt="Naomi"
+            className="aspect-square w-full max-w-md rounded-full object-cover object-top md:max-w-[28rem]"
+          />
         </div>
       </div>
     </div>

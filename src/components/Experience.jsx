@@ -16,7 +16,7 @@ import {
 
 const Experience = () => {
   const techs = [
-    { id: 1, Icon: SiGithub, title: "GitHub", color: "#6e5494" },
+    { id: 1, Icon: SiGithub, title: "GitHub", color: "#181717" },
     { id: 2, Icon: SiHtml5, title: "HTML", color: "#E34F26" },
     { id: 3, Icon: SiCss3, title: "CSS", color: "#1572B6" },
     { id: 4, Icon: SiJavascript, title: "JavaScript", color: "#F7DF1E" },
@@ -27,34 +27,40 @@ const Experience = () => {
     { id: 9, Icon: SiReact, title: "React", color: "#61DAFB" },
     { id: 10, Icon: SiPython, title: "Python", color: "#3776AB" },
     { id: 11, Icon: SiDjango, title: "Django", color: "#092E20" },
-    { id: 12, Icon: SiExpress, title: "Express", color: "#3C3C3C" },
+    { id: 12, Icon: SiExpress, title: "Express", color: "#000000" },
+  ];
+
+  const skills = [
+    "Responsive design",
+    "Design systems",
+    "Accessibility",
+    "Motion & interaction",
+    "Brand identity",
+    "Performance",
   ];
 
   return (
-    <div name="experience" className="w-full bg-transparent py-10 md:py-16">
+    <div name="toolkit" className="w-full bg-cream py-16 md:py-24">
       <div className="mx-auto flex max-w-screen-2xl flex-col px-6 md:px-10">
-        <div className="mb-12 text-center">
-          <p className="font-serif text-4xl font-light text-black sm:text-5xl md:text-6xl">
-            Experience
-          </p>
-          <div className="accent-rule mx-auto mt-4 h-px w-40" />
-          <p className="mt-6 font-sans font-light text-ink/95">
-            Tools and technologies I work with
-          </p>
-        </div>
+        <p className="gold-text font-sans text-[11px] font-bold uppercase tracking-[0.24em]">
+          Tech stack
+        </p>
+        <p className="gold-text mt-3 font-sans text-4xl font-black uppercase tracking-tight sm:text-5xl md:text-6xl">
+          Toolkit
+        </p>
+        <div className="mt-6 h-px w-full bg-ink" />
+        <p className="gold-text mt-6 font-sans text-sm font-bold uppercase tracking-[0.18em]">
+          Tools and technologies I work with
+        </p>
 
-        <div className="tech-scene">
+        <div className="tech-scene mt-10">
           <div className="tech-ring" style={{ "--n": techs.length }}>
             {techs.map(({ id, Icon, title, color }, i) => (
-              <div
-                key={id}
-                className="tech-card shadow-soft"
-                style={{ "--i": i }}
-              >
+              <div key={id} className="tech-card" style={{ "--i": i }}>
                 <Icon
                   size={72}
                   aria-label={title}
-                  style={{ color, filter: `drop-shadow(0 6px 14px ${color}59)` }}
+                  style={{ color }}
                   className="h-14 w-14 sm:h-16 sm:w-16 md:h-20 md:w-20"
                 />
                 <span className="tech-card-label">{title}</span>
@@ -62,6 +68,17 @@ const Experience = () => {
             ))}
           </div>
         </div>
+
+        <ul className="mt-14 flex flex-wrap gap-3">
+          {skills.map((s) => (
+            <li
+              key={s}
+              className="border border-line bg-white px-4 py-2 font-sans text-[11px] font-bold uppercase tracking-[0.16em] text-ink"
+            >
+              {s}
+            </li>
+          ))}
+        </ul>
       </div>
     </div>
   );
