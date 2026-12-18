@@ -3,10 +3,10 @@ import Contact from "./components/Contact";
 import About from "./components/About";
 import Home from "./components/Home";
 import NavBar from "./components/NavBar";
-import Portfolio from "./components/Portfolio";
+import Portfolio, { techProjects, studioProjects } from "./components/Portfolio";
 import Reviews from "./components/Reviews";
 import Book from "./components/Book";
-import Channel from "./components/Channel";
+import Journal from "./components/Journal";
 import Footer from "./components/Footer";
 
 function App() {
@@ -17,9 +17,20 @@ function App() {
         <Home />
         <About />
         <Book />
-        <Channel />
-        <Portfolio />
+        <Portfolio
+          id="technology"
+          title="The Lab"
+          eyebrow="Products, apps and experiments"
+          items={techProjects}
+        />
         <Experience />
+        <Portfolio
+          id="studio"
+          title="Selected Work"
+          eyebrow="Play, stories and sound"
+          items={studioProjects}
+        />
+        <Journal />
         <Reviews />
         <Contact />
         <Footer />

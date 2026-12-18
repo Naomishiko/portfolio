@@ -1,17 +1,16 @@
 import React from "react";
-
-const NAV_OFFSET = 64;
+import { scrollToSection } from "../lib/scrollToSection";
 
 const columns = [
   {
     id: 1,
     heading: "Explore",
-    links: ["home", "about", "book"],
+    links: ["home", "about", "books"],
   },
   {
     id: 2,
     heading: "Work",
-    links: ["channel", "website", "toolkit", "reviews"],
+    links: ["technology", "studio", "journal"],
   },
   {
     id: 3,
@@ -23,14 +22,7 @@ const columns = [
 const Footer = () => {
   const goTo = (e, target) => {
     e.preventDefault();
-    const el =
-      document.getElementById(target) ||
-      document.getElementsByName(target)[0] ||
-      document.getElementsByClassName(target)[0];
-    if (!el) return;
-    const top = el.getBoundingClientRect().top + window.scrollY - NAV_OFFSET;
-    window.scrollTo({ top, behavior: "smooth" });
-    window.history.replaceState(null, "", `#${target}`);
+    scrollToSection(target);
   };
 
   return (
@@ -42,8 +34,8 @@ const Footer = () => {
               Naomi Studio
             </p>
             <p className="mt-4 max-w-xs font-sans text-sm leading-relaxed text-muted">
-              Design, code, and a little sparkle. Websites, brand marks, and
-              interfaces built with care.
+              Beauty, technology and innovation. Books, products and digital
+              experiences built with care.
             </p>
           </div>
 

@@ -5,8 +5,8 @@ test("hamburger opens and closes the mobile menu", () => {
   render(<NavBar />);
 
   fireEvent.click(screen.getByLabelText("Toggle menu"));
-  expect(screen.getAllByText("about")).toHaveLength(2);
+  expect(screen.getAllByText("the founder")).toHaveLength(2);
 
   fireEvent.click(screen.getByLabelText("Toggle menu"));
-  expect(screen.getAllByText("about")).toHaveLength(1);
+  expect(screen.getAllByText("the founder")).toHaveLength(1);
 });

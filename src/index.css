@@ -350,6 +350,18 @@
   transition: transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
 }
 
+.work-slide--grid {
+  width: 100%;
+  flex: initial;
+}
+
+.work-slide--grid .work-slide__media img {
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top center;
+}
+
 .work-slide::after {
   content: none;
 }

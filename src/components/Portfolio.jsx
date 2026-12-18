@@ -20,17 +20,7 @@ const Stars = ({ value }) => (
   </span>
 );
 
-const Portfolio = () => {
-  const portfolios = [
-    {
-      id: 6,
-      src: kidsPlayClub,
-      title: "kids play club",
-      desc: "Nursery rhymes & learning songs",
-      url: CHANNEL_URL,
-      cta: "Watch",
-      tag: "YouTube",
-    },
+const techProjects = [
     {
       id: 3,
       src: duespy,
@@ -50,6 +40,18 @@ const Portfolio = () => {
       cta: "View",
       rating: 5,
       tag: "App",
+    },
+];
+
+const studioProjects = [
+    {
+      id: 6,
+      src: kidsPlayClub,
+      title: "kids play club",
+      desc: "Nursery rhymes & learning songs",
+      url: CHANNEL_URL,
+      cta: "Watch",
+      tag: "YouTube",
     },
     {
       id: 1,
@@ -71,6 +73,9 @@ const Portfolio = () => {
       rating: 4,
       tag: "Game",
     },
+];
+
+const bookProjects = [
     {
       id: 5,
       src: beautyProductDictionary,
@@ -84,7 +89,62 @@ const Portfolio = () => {
     },
   ];
 
-  const slides = portfolios;
+export const projects = [...techProjects, ...studioProjects, ...bookProjects];
+export { techProjects, studioProjects };
+
+const Slide = ({
+  id,
+  src,
+  title,
+  desc,
+  url,
+  cta,
+  rating,
+  tag,
+  fit,
+  clone,
+  inGrid,
+}) => (
+  <a
+    href={url}
+    target="_blank"
+    rel="noreferrer"
+    className={`work-slide${inGrid ? " work-slide--grid" : ""}`}
+    aria-hidden={clone || undefined}
+    tabIndex={clone ? -1 : undefined}
+  >
+    <div
+      className={`work-slide__media${
+        fit === "contain" ? " work-slide__media--contain" : ""
+      }`}
+    >
+      <img src={src} alt={title} loading="lazy" decoding="async" />
+      <span className="badge badge--accent absolute left-3 top-3">{tag}</span>
+    </div>
+    <div className="work-slide__body">
+      <div className="flex items-start justify-between gap-3">
+        <h3 className="font-sans text-lg font-bold uppercase tracking-tight text-ink">
+          {title}
+        </h3>
+        {typeof rating === "number" && <Stars value={rating} />}
+      </div>
+      <p className="mt-1 font-sans text-sm font-normal text-muted">{desc}</p>
+      <span className="work-slide__cta">
+        {cta}
+        <span aria-hidden="true">&rarr;</span>
+      </span>
+    </div>
+  </a>
+);
+
+const Portfolio = ({
+  id = "website",
+  title = "Website",
+  eyebrow = "A few things I've built",
+  items = projects,
+}) => {
+  const slides = items;
+  const drift = slides.length > 2;
 
   const trackRef = useRef(null);
 
@@ -130,84 +190,61 @@ const Portfolio = () => {
   };
 
   return (
-    <div name="website" className="w-full bg-white py-16 md:py-24">
+    <div name={id} className="w-full bg-white py-16 md:py-24">
       <div className="mx-auto flex max-w-screen-2xl flex-col px-6 md:px-10">
         <h2 className="font-sans text-4xl font-black uppercase tracking-tight text-clay sm:text-5xl md:text-6xl">
-          Website
+          {title}
         </h2>
         <div className="mt-6 h-px w-full bg-ink" />
         <p className="mt-6 font-sans text-sm font-bold uppercase tracking-[0.18em] text-clay">
-          A few things I&apos;ve built
+          {eyebrow}
         </p>
 
-        <div className="work-scene mt-10">
-          <div className="work-track" ref={trackRef}>
-            {[...slides, ...slides].map(({ id, src, title, desc, url, cta, rating, tag, fit }, i) => {
-              const clone = i >= slides.length;
-              return (
-              <a
-                key={`${id}-${i}`}
-                href={url}
-                target="_blank"
-                rel="noreferrer"
-                className="work-slide"
-                aria-hidden={clone || undefined}
-                tabIndex={clone ? -1 : undefined}
-              >
-                <div
-                  className={`work-slide__media${
-                    fit === "contain" ? " work-slide__media--contain" : ""
-                  }`}
-                >
-                  <img src={src} alt={title} loading="lazy" decoding="async" />
-                  <span className="badge badge--accent absolute left-3 top-3">
-                    {tag}
-                  </span>
-                </div>
-                <div className="work-slide__body">
-                  <div className="flex items-start justify-between gap-3">
-                    <h3 className="font-sans text-lg font-bold uppercase tracking-tight text-ink">
-                      {title}
-                    </h3>
-                    {typeof rating === "number" && <Stars value={rating} />}
-                  </div>
-                  <p className="mt-1 font-sans text-sm font-normal text-muted">
-                    {desc}
-                  </p>
-                  <span className="work-slide__cta">
-                    {cta}
-                    <span aria-hidden="true">&rarr;</span>
-                  </span>
-                </div>
-              </a>
-              );
-            })}
-          </div>
-        </div>
+        {drift ? (
+          <>
+            <div className="work-scene mt-10">
+              <div className="work-track" ref={trackRef}>
+                {[...slides, ...slides].map((item, i) => (
+                  <Slide
+                    key={`${item.id}-${i}`}
+                    {...item}
+                    clone={i >= slides.length}
+                  />
+                ))}
+              </div>
+            </div>
 
-        <div className="mt-6 flex items-center justify-between gap-4">
-          <p className="font-sans text-[11px] font-bold uppercase tracking-[0.18em] text-muted">
-            Drag or use the arrows &middot; it slides on its own
-          </p>
-          <div className="flex gap-2">
-            <button
-              type="button"
-              onClick={() => scrollBy(-1)}
-              aria-label="Previous projects"
-              className="work-nav"
-            >
-              <FaChevronLeft aria-hidden="true" />
-            </button>
-            <button
-              type="button"
-              onClick={() => scrollBy(1)}
-              aria-label="Next projects"
-              className="work-nav"
-            >
-              <FaChevronRight aria-hidden="true" />
-            </button>
+            <div className="mt-6 flex items-center justify-between gap-4">
+              <p className="font-sans text-[11px] font-bold uppercase tracking-[0.18em] text-muted">
+                Drag or use the arrows &middot; it slides on its own
+              </p>
+              <div className="flex gap-2">
+                <button
+                  type="button"
+                  onClick={() => scrollBy(-1)}
+                  aria-label="Previous projects"
+                  className="work-nav"
+                >
+                  <FaChevronLeft aria-hidden="true" />
+                </button>
+                <button
+                  type="button"
+                  onClick={() => scrollBy(1)}
+                  aria-label="Next projects"
+                  className="work-nav"
+                >
+                  <FaChevronRight aria-hidden="true" />
+                </button>
+              </div>
+            </div>
+          </>
+        ) : (
+          <div className="mt-10 grid w-full grid-cols-1 gap-6 sm:grid-cols-2">
+            {slides.map((item) => (
+              <Slide key={item.id} {...item} inGrid />
+            ))}
           </div>
-        </div>
+        )}
       </div>
     </div>
   );

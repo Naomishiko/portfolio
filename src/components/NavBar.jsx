@@ -6,14 +6,13 @@ const NavBar = () => {
   const [nav, setNav] = useState(false);
 
   const links = [
-    { id: 1, link: "home" },
-    { id: 2, link: "about" },
-    { id: 3, link: "book" },
-    { id: 4, link: "channel" },
-    { id: 5, link: "website" },
-    { id: 6, link: "toolkit" },
-    { id: 7, link: "reviews" },
-    { id: 8, link: "contact" },
+    { id: 1, link: "home", label: "home" },
+    { id: 2, link: "about", label: "the founder" },
+    { id: 3, link: "books", label: "publishing" },
+    { id: 4, link: "technology", label: "the lab" },
+    { id: 5, link: "studio", label: "selected work" },
+    { id: 6, link: "journal", label: "the journal" },
+    { id: 7, link: "contact", label: "let's connect" },
   ];
 
   const goTo = (e, target) => {
@@ -38,14 +37,14 @@ const NavBar = () => {
         </a>
 
         <ul className="hidden items-center gap-7 lg:flex">
-          {links.map(({ id, link }) => (
+          {links.map(({ id, link, label }) => (
             <li key={id}>
               <a
                 href={`#${link}`}
                 onClick={(e) => goTo(e, link)}
-                className="nav-gold-btn cursor-pointer font-sans text-[11px] font-bold uppercase tracking-[0.2em]"
+                className="nav-gold-btn cursor-pointer font-sans text-[10px] font-bold uppercase tracking-[0.16em] xl:text-[11px] xl:tracking-[0.18em]"
               >
-                {link}
+                {label}
               </a>
             </li>
           ))}
@@ -63,14 +62,14 @@ const NavBar = () => {
 
         {nav && (
           <ul className="absolute left-0 top-0 z-10 flex h-screen w-full flex-col items-center justify-center gap-4 bg-white">
-            {links.map(({ id, link }) => (
+            {links.map(({ id, link, label }) => (
               <li key={id}>
                 <a
                   href={`#${link}`}
                   onClick={(e) => goTo(e, link)}
                   className="nav-gold-btn cursor-pointer font-sans text-3xl font-black uppercase tracking-[0.1em]"
                 >
-                  {link}
+                  {label}
                 </a>
               </li>
             ))}

@@ -17,13 +17,13 @@ const contents = [
 
 const Book = () => {
   return (
-    <div name="book" className="w-full bg-white py-16 md:py-24">
+    <div name="books" className="w-full bg-white py-16 md:py-24">
       <div className="mx-auto flex max-w-screen-2xl flex-col px-6 md:px-10">
         <p className="font-sans text-[11px] font-bold uppercase tracking-[0.24em] text-clay">
-          Book
+          Books
         </p>
         <h2 className="mt-3 font-sans text-4xl font-black uppercase tracking-tight text-ink sm:text-5xl md:text-6xl">
-          My Book
+          Publishing
         </h2>
         <div className="mt-6 h-px w-full bg-ink" />
         <p className="mt-6 font-sans text-sm font-medium uppercase tracking-[0.18em] text-muted">
@@ -47,6 +47,9 @@ const Book = () => {
             <h3 className="font-sans text-2xl font-black uppercase tracking-tight text-ink sm:text-3xl">
               The Beauty Product Dictionary
             </h3>
+            <p className="mt-2 font-sans text-[10px] font-bold uppercase tracking-[0.2em] text-muted">
+              The Beauty Knowledge Collection &middot; Book one
+            </p>
             <p className="mt-3 font-sans text-sm font-bold uppercase tracking-[0.14em] text-clay">
               The complete guide to skincare ingredients, products, routines &amp;
               beauty terminology
@@ -95,6 +98,14 @@ const Book = () => {
               >
                 Buy on Lulu
                 <span aria-hidden="true">&rarr;</span>
+              </a>
+              <a
+                href={BOOK_URL}
+                target="_blank"
+                rel="noreferrer"
+                className="ghost-cta"
+              >
+                Look inside
               </a>
               <p className="font-sans text-[11px] font-bold uppercase tracking-[0.18em] text-muted">
                 152 pages &middot; Paperback &middot; $16.99
