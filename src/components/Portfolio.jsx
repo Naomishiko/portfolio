@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from "react";
+import React, { useEffect, useRef } from "react";
 import { FaChevronLeft, FaChevronRight } from "react-icons/fa";
 import lebronjamesTrivia from "../assets/portfolio/lebronjamesTrivia.jpg";
 import tictac from "../assets/portfolio/tictac.jpg";
@@ -19,8 +19,6 @@ const Stars = ({ value }) => (
     <span className="text-line">{"★".repeat(5 - value)}</span>
   </span>
 );
-
-const DRIFT_PX_PER_MS = 0.034;
 
 const Portfolio = () => {
   const portfolios = [
@@ -89,12 +87,15 @@ const Portfolio = () => {
   const slides = portfolios;
 
   const trackRef = useRef(null);
-  const [paused, setPaused] = useState(false);
 
   useEffect(() => {
     const track = trackRef.current;
-    if (!track || paused) return;
-    if (window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) return;
+    if (!track) return;
+
+    const reduce = window.matchMedia?.(
+      "(prefers-reduced-motion: reduce)"
+    ).matches;
+    const speed = reduce ? 0.012 : 0.034;
 
     const first = track.children[0];
     const firstClone = track.children[slides.length];
@@ -109,7 +110,7 @@ const Portfolio = () => {
     const step = (now) => {
       const elapsed = now - previous;
       previous = now;
-      track.scrollLeft += elapsed * DRIFT_PX_PER_MS;
+      track.scrollLeft += elapsed * speed;
       if (loopWidth > 0 && track.scrollLeft >= loopWidth) {
         track.scrollLeft -= loopWidth;
       }
@@ -118,7 +119,7 @@ const Portfolio = () => {
 
     frame = requestAnimationFrame(step);
     return () => cancelAnimationFrame(frame);
-  }, [paused, slides.length]);
+  }, [slides.length]);
 
   const scrollBy = (dir) => {
     const track = trackRef.current;
@@ -140,15 +141,7 @@ const Portfolio = () => {
         </p>
 
         <div className="work-scene mt-10">
-          <div
-            className="work-track"
-            ref={trackRef}
-            onMouseEnter={() => setPaused(true)}
-            onMouseLeave={() => setPaused(false)}
-            onFocus={() => setPaused(true)}
-            onBlur={() => setPaused(false)}
-            onTouchStart={() => setPaused(true)}
-          >
+          <div className="work-track" ref={trackRef}>
             {[...slides, ...slides].map(({ id, src, title, desc, url, cta, rating, tag, fit }, i) => {
               const clone = i >= slides.length;
               return (
