@@ -15,7 +15,7 @@ const Contact = () => {
         <p className="font-sans text-[11px] font-bold uppercase tracking-[0.24em] text-clay">
           Contact
         </p>
-        <h2 className="mt-3 font-sans text-4xl font-black uppercase tracking-tight text-clay sm:text-5xl md:text-6xl">
+        <h2 className="mt-3 font-serif text-5xl font-semibold leading-[1.05] tracking-tight text-ink sm:text-5xl md:text-6xl">
           Let&apos;s talk
         </h2>
         <div className="mt-6 h-px w-full bg-ink" />

@@ -72,7 +72,7 @@ const Reviews = () => {
   return (
     <div name="reviews" className="w-full bg-cream py-16 md:py-24">
       <div className="mx-auto flex max-w-screen-2xl flex-col px-6 md:px-10">
-        <h2 className="font-sans text-4xl font-black uppercase tracking-tight text-ink sm:text-5xl md:text-6xl">
+        <h2 className="font-serif text-5xl font-semibold leading-[1.05] tracking-tight text-ink sm:text-5xl md:text-6xl">
           Reviews
         </h2>
         <div className="mt-6 h-px w-full bg-ink" />

@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,500;0,600;0,700;0,900;1,300;1,400;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -6,7 +6,7 @@
 
 @layer base {
   html {
-    font-family: 'Merriweather', Georgia, serif;
+    font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
     scroll-behavior: smooth;
   }
 
@@ -57,7 +57,7 @@
 
   ::selection {
     background-color: rgba(212, 175, 55, 0.35);
-    color: #3a1024;
+    color: #242424;
   }
 
   ::-webkit-scrollbar {
@@ -65,38 +65,38 @@
   }
 
   ::-webkit-scrollbar-track {
-    background: #ffe3f1;
+    background: #F1E7E3;
   }
 
   ::-webkit-scrollbar-thumb {
-    background: #e67ba3;
+    background: #D5C0A0;
     border-radius: 9999px;
   }
 
   ::-webkit-scrollbar-thumb:hover {
-    background: #d65c88;
+    background: #B69B72;
   }
 }
 
 @layer components {
   .gold-rule {
-    background-image: linear-gradient(90deg, transparent, #D4AF37, transparent);
+    background-image: linear-gradient(90deg, transparent, #B69B72, transparent);
   }
 
   .gold-glow {
-    background: radial-gradient(ellipse at center, rgba(212, 175, 55, 0.22), transparent 70%);
+    background: radial-gradient(ellipse at center, rgba(182, 155, 114, 0.22), transparent 70%);
   }
 
   .blush-glow {
-    background: radial-gradient(ellipse at center, rgba(212, 175, 55, 0.28), transparent 70%);
+    background: radial-gradient(ellipse at center, rgba(233, 200, 203, 0.5), transparent 70%);
   }
 
   .accent-rule {
-    background-image: linear-gradient(90deg, transparent, #D4AF37, #F0B95C, transparent);
+    background-image: linear-gradient(90deg, transparent, #B69B72, #D5C0A0, transparent);
   }
 
   .accent-text {
-    background-image: linear-gradient(90deg, #e9c868, #d4af37, #f0b95c);
+    background-image: linear-gradient(90deg, #D5C0A0, #B69B72, #8A7050);
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
@@ -143,7 +143,7 @@
   gap: 0.4em;
   padding: 0.6em;
   border-radius: 0.9rem;
-  border: 2px solid #c09a2c;
+  border: 2px solid #B69B72;
   background: #ffffff;
   text-align: center;
   -webkit-backface-visibility: hidden;
@@ -190,12 +190,12 @@
   z-index: 2;
   display: block;
   padding: 1.28em 3.15em;
-  font-family: 'Merriweather', Georgia, serif;
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
   font-size: 0.97rem;
   font-weight: 700;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  background: linear-gradient(295deg, #7a5200 5%, #b8860b 50%, #8a5f0a 95%);
+  background: linear-gradient(295deg, #6C573E 5%, #B69B72 50%, #8A7050 95%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -272,7 +272,7 @@
 .nav-gold-btn {
   display: inline-block;
   background: transparent;
-  color: #7a5200;
+  color: #6C573E;
   border: 0;
   border-radius: 0;
   box-shadow: none;
@@ -281,14 +281,14 @@
 
 .nav-gold-btn:hover,
 .nav-gold-btn:focus-visible {
-  color: #ab4824;
+  color: #72243D;
   box-shadow: none;
 }
 
 /* ---- Side mail tab (matches the Get In Touch button) ---- */
 .mail-tab {
   background: transparent;
-  color: #7a5200;
+  color: #6C573E;
   border: 1px solid rgba(184, 134, 11, 0.6);
   backdrop-filter: blur(6px);
   -webkit-backdrop-filter: blur(6px);
@@ -344,7 +344,7 @@
   overflow: hidden;
   border-radius: 0.75rem;
   background: #ffffff;
-  border: 2px solid #ab4824;
+  border: 2px solid #72243D;
   box-shadow: 0 12px 28px -12px rgba(95, 69, 15, 0.7);
   scroll-snap-align: start;
   transition: transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
@@ -369,14 +369,14 @@
 .work-slide:hover,
 .work-slide:focus-visible {
   transform: translateY(-4px);
-  border-color: #684537;
+  border-color: #5F5A56;
   box-shadow: 0 20px 44px -18px rgba(95, 69, 15, 0.75);
 }
 
 .work-slide__media {
   position: relative;
   overflow: hidden;
-  background: #f6ede0;
+  background: #EFE6E1;
 }
 
 .work-slide__media img {
@@ -427,12 +427,12 @@
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: #fff;
-  background: #2b2727;
+  background: #242424;
   transition: background 0.25s ease;
 }
 
 .work-slide:hover .work-slide__cta {
-  background: #ab4824;
+  background: #72243D;
 }
 
 /* ---- Star ratings, tags, arrow controls ---- */
@@ -441,7 +441,7 @@
   align-items: center;
   gap: 0.1em;
   line-height: 1;
-  color: #ab4824;
+  color: #72243D;
 }
 
 .stars--sm {
@@ -463,18 +463,18 @@
   font-weight: 800;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  background: #2b2727;
+  background: #242424;
   color: #fff;
 }
 
 .badge--accent {
-  background: #ab4824;
+  background: #72243D;
   color: #fff;
 }
 
 .badge--soft {
-  background: #f6ede0;
-  color: #684537;
+  background: #EFE6E1;
+  color: #5F5A56;
 }
 
 .work-nav {
@@ -483,19 +483,19 @@
   width: 2.75rem;
   height: 2.75rem;
   background: #fff;
-  border: 1px solid #2b2727;
-  color: #2b2727;
+  border: 1px solid #242424;
+  color: #242424;
   cursor: pointer;
   transition: background 0.2s ease, color 0.2s ease;
 }
 
 .work-nav:hover {
-  background: #2b2727;
+  background: #242424;
   color: #fff;
 }
 
 .work-nav:focus-visible {
-  outline: 2px solid #ab4824;
+  outline: 2px solid #72243D;
   outline-offset: 2px;
 }
 
@@ -612,17 +612,17 @@
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: #fff;
-  background: #2b2727;
+  background: #242424;
   transition: background 0.25s ease;
 }
 
 .book-cta:hover,
 .book-cta:focus-visible {
-  background: #ab4824;
+  background: #72243D;
 }
 
 .book-cta:focus-visible {
-  outline: 2px solid #ab4824;
+  outline: 2px solid #72243D;
   outline-offset: 2px;
 }
 
@@ -635,18 +635,18 @@
   font-weight: 800;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: #0a0206;
-  border: 1px solid #0a0206;
+  color: #242424;
+  border: 1px solid #242424;
   transition: color 0.25s ease, border-color 0.25s ease;
 }
 
 .ghost-cta:hover,
 .ghost-cta:focus-visible {
-  color: #ab4824;
-  border-color: #ab4824;
+  color: #72243D;
+  border-color: #72243D;
 }
 
 .ghost-cta:focus-visible {
-  outline: 2px solid #ab4824;
+  outline: 2px solid #72243D;
   outline-offset: 2px;
 }

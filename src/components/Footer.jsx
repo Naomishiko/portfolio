@@ -30,7 +30,7 @@ const Footer = () => {
       <div className="mx-auto flex max-w-screen-2xl flex-col">
         <div className="grid w-full grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4">
           <div className="lg:col-span-1">
-            <p className="font-sans text-2xl font-black uppercase tracking-tight text-ink">
+            <p className="font-serif text-3xl font-semibold tracking-tight text-ink">
               Naomi Studio
             </p>
             <p className="mt-4 max-w-xs font-sans text-sm leading-relaxed text-muted">

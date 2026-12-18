@@ -123,7 +123,7 @@ const Slide = ({
     </div>
     <div className="work-slide__body">
       <div className="flex items-start justify-between gap-3">
-        <h3 className="font-sans text-lg font-bold uppercase tracking-tight text-ink">
+        <h3 className="font-serif text-2xl font-semibold leading-tight tracking-tight text-ink">
           {title}
         </h3>
         {typeof rating === "number" && <Stars value={rating} />}
@@ -192,7 +192,7 @@ const Portfolio = ({
   return (
     <div name={id} className="w-full bg-white py-16 md:py-24">
       <div className="mx-auto flex max-w-screen-2xl flex-col px-6 md:px-10">
-        <h2 className="font-sans text-4xl font-black uppercase tracking-tight text-clay sm:text-5xl md:text-6xl">
+        <h2 className="font-serif text-5xl font-semibold leading-[1.05] tracking-tight text-ink sm:text-5xl md:text-6xl">
           {title}
         </h2>
         <div className="mt-6 h-px w-full bg-ink" />

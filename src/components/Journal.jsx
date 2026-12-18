@@ -35,7 +35,7 @@ const Journal = () => {
         <p className="font-sans text-[11px] font-bold uppercase tracking-[0.24em] text-clay">
           Notes &amp; announcements
         </p>
-        <h2 className="mt-3 font-sans text-4xl font-black uppercase tracking-tight text-ink sm:text-5xl md:text-6xl">
+        <h2 className="mt-3 font-serif text-5xl font-semibold leading-[1.05] tracking-tight text-ink sm:text-5xl md:text-6xl">
           The Journal
         </h2>
         <div className="mt-6 h-px w-full bg-ink" />
@@ -49,7 +49,7 @@ const Journal = () => {
               <p className="font-sans text-[10px] font-bold uppercase tracking-[0.2em] text-clay">
                 {kind}
               </p>
-              <h3 className="mt-3 font-sans text-lg font-black uppercase leading-tight tracking-tight text-ink">
+              <h3 className="mt-3 font-serif text-2xl font-semibold leading-tight tracking-tight text-ink">
                 {title}
               </h3>
               <p className="mt-3 flex-1 font-sans text-sm leading-relaxed text-ink/80">
