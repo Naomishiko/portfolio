@@ -1,0 +1,108 @@
+.article-share {
+  position: relative;
+  display: inline-flex;
+  margin: 2rem 0 0;
+}
+
+.article-share__button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border: 1px solid var(--line, #e3dad2);
+  background: transparent;
+  color: var(--burgundy, #72243d);
+  cursor: pointer;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  line-height: 1;
+  text-transform: uppercase;
+  transition: border-color 0.25s ease, color 0.25s ease;
+}
+
+.article-share__button:hover,
+.article-share__button:focus-visible {
+  border-color: var(--gold, #b69b72);
+  color: var(--burgundy, #72243d);
+  outline: none;
+}
+
+.article-share__menu {
+  position: absolute;
+  left: 0;
+  bottom: calc(100% + 10px);
+  z-index: 90;
+  width: 252px;
+  max-width: calc(100vw - 32px);
+  padding: 10px;
+  background: #fff;
+  border: 1px solid var(--line, #e3dad2);
+  box-shadow: 0 20px 45px rgba(36, 36, 36, 0.14);
+}
+
+.article-share__menu[hidden] {
+  display: none;
+}
+
+.article-share__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px;
+}
+
+.article-share__item {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 6px;
+  width: 100%;
+  padding: 9px 10px;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  line-height: 1;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--ink, #242424);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.article-share__item:hover,
+.article-share__item:focus-visible {
+  background: var(--cream, #f6efe9);
+  color: var(--burgundy, #72243d);
+  outline: none;
+}
+
+.article-share__arrow {
+  margin-left: auto;
+  font-size: 11px;
+  letter-spacing: 0;
+  color: var(--gold, #b69b72);
+  opacity: 0.8;
+}
+
+.article-share__rule {
+  height: 1px;
+  margin: 8px 2px;
+  background: var(--line, #e3dad2);
+}
+
+
+.article-share__copy {
+  justify-content: flex-start;
+}
+
+@media (max-width: 639px) {
+  .article-share__menu {
+    left: 0;
+    width: min(252px, calc(100vw - 48px));
+  }
+}
