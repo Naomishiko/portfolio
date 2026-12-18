@@ -8,3 +8,29 @@
 .note-link:hover {
   text-decoration: none;
 }
+
+.note-row {
+  transition: background-color 0.3s ease;
+}
+
+.note-row:hover {
+  background-color: rgba(215, 196, 167, 0.16);
+}
+
+.note-row:hover .note-title {
+  color: #72243d;
+}
+
+.note-row:hover .note-preview {
+  color: #2b2320;
+}
+
+.note-row:hover .note-more {
+  text-decoration: underline;
+}
+
+@media (max-width: 479px) {
+  .note-meta-dot {
+    display: none;
+  }
+}
