@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "./static/css/main.3fbc761c.css",
-    "main.js": "./static/js/main.73370ba3.js",
+    "main.js": "./static/js/main.82fc2641.js",
     "static/media/naomishiko-896.webp": "./static/media/naomishiko-896.1ff9804ea36029f1b480.webp",
     "static/media/beautyProductDictionary.webp": "./static/media/beautyProductDictionary.87949e94cb183f194b84.webp",
     "static/media/glitter.webp": "./static/media/glitter.f66d288bd9d57f882457.webp",
@@ -14,10 +14,10 @@
     "index.html": "./index.html",
     "static/media/fabric.svg": "./static/media/fabric.2b6ba5cc70d165a0299c.svg",
     "main.3fbc761c.css.map": "./static/css/main.3fbc761c.css.map",
-    "main.73370ba3.js.map": "./static/js/main.73370ba3.js.map"
+    "main.82fc2641.js.map": "./static/js/main.82fc2641.js.map"
   },
   "entrypoints": [
     "static/css/main.3fbc761c.css",
-    "static/js/main.73370ba3.js"
+    "static/js/main.82fc2641.js"
   ]
 }
