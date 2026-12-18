@@ -99,14 +99,6 @@ const Book = () => {
                 Buy on Lulu
                 <span aria-hidden="true">&rarr;</span>
               </a>
-              <a
-                href={BOOK_URL}
-                target="_blank"
-                rel="noreferrer"
-                className="ghost-cta"
-              >
-                Look inside
-              </a>
               <p className="font-sans text-[11px] font-bold uppercase tracking-[0.18em] text-muted">
                 152 pages &middot; Paperback &middot; $16.99
               </p>
