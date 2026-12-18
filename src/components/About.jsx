@@ -20,6 +20,11 @@ const About = () => {
         <div className="mt-10 grid w-full grid-cols-1 gap-12 lg:grid-cols-3">
           <div className="space-y-6 font-sans text-base leading-relaxed text-ink/85 md:text-lg lg:col-span-2">
             <p>
+              I&apos;m Naomi Shiko, an entrepreneur exploring the intersection of
+              beauty, technology, creativity and innovation. I create meaningful
+              products, educational resources and digital experiences.
+            </p>
+            <p>
               The projects here began as sketches, and I&apos;ve learned enough along
               the way to make what I picture instead of handing it off. That&apos;s the
               part I love most: an idea becoming something real that other people can
