@@ -1,6 +1,7 @@
 import React from "react";
 import naomishiko896 from "../assets/naomishiko-896.webp";
 import naomishiko448 from "../assets/naomishiko-448.webp";
+import { scrollToSection } from "../lib/scrollToSection";
 
 const stats = [
   { id: 1, value: "6+", label: "Projects shipped" },
@@ -16,20 +17,44 @@ const Home = () => {
     >
       <div className="relative mx-auto flex w-full max-w-screen-2xl flex-col items-center justify-center gap-10 px-6 pb-16 pt-24 md:min-h-screen md:flex-row md:gap-20 md:px-10 md:py-0">
         <div className="flex flex-1 flex-col justify-center text-center md:text-left">
-          <p className="font-sans text-[15.94px] font-bold uppercase tracking-[0.12em] text-clay sm:tracking-[0.24em]">
-            Designer, Author &amp; Creator
+          <p className="font-sans text-[12px] font-bold uppercase tracking-[0.24em] text-clay">
+            Beauty &middot; Technology &middot; Innovation
           </p>
           <h1 className="mt-4 font-sans text-4xl font-black uppercase leading-[1.02] tracking-tight text-ink sm:text-5xl md:text-6xl">
-            Hello, I&apos;m Naomi
+            Naomi Studio.
           </h1>
           <p className="mt-6 max-w-xl font-sans text-xl font-bold uppercase leading-[1.1] tracking-tight text-ink sm:text-2xl md:text-3xl">
-            Design, stories, and a little sparkle.
+            Turning ideas into possibilities.
           </p>
           <p className="mt-5 max-w-lg font-sans text-base leading-relaxed text-muted md:text-lg">
-            I write books, make songs for little ones, and design brand marks,
-            covers, and the occasional website &mdash; all of it considered, from
-            the first idea to the last detail.
+            I&apos;m Naomi Shiko, an entrepreneur exploring the intersection of
+            beauty, technology, creativity and innovation. I create meaningful
+            products, educational resources and digital experiences.
           </p>
+
+          <div className="mt-8 flex flex-wrap items-center justify-center gap-3 md:justify-start">
+            <a
+              href="#website"
+              onClick={(e) => {
+                e.preventDefault();
+                scrollToSection("website");
+              }}
+              className="book-cta"
+            >
+              Explore my work
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+            <a
+              href="#about"
+              onClick={(e) => {
+                e.preventDefault();
+                scrollToSection("about");
+              }}
+              className="ghost-cta"
+            >
+              About me
+            </a>
+          </div>
 
           <dl className="mt-10 grid w-full max-w-md grid-cols-3 gap-4 border-t border-line pt-6">
             {stats.map(({ id, value, label }) => (

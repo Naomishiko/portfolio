@@ -1,7 +1,6 @@
 import React, { useState } from "react";
 import { FaBars, FaTimes } from "react-icons/fa";
-
-const NAV_OFFSET = 64;
+import { scrollToSection } from "../lib/scrollToSection";
 
 const NavBar = () => {
   const [nav, setNav] = useState(false);
@@ -20,14 +19,7 @@ const NavBar = () => {
   const goTo = (e, target) => {
     e.preventDefault();
     setNav(false);
-    const el =
-      document.getElementById(target) ||
-      document.getElementsByName(target)[0] ||
-      document.getElementsByClassName(target)[0];
-    if (!el) return;
-    const top = el.getBoundingClientRect().top + window.scrollY - NAV_OFFSET;
-    window.scrollTo({ top, behavior: "smooth" });
-    window.history.replaceState(null, "", `#${target}`);
+    scrollToSection(target);
   };
 
   return (
