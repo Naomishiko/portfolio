@@ -13,18 +13,26 @@ const resources = [
   },
   {
     id: 2,
+    title: "The Beauty Essentials Collection",
+    format: "Digital bundle \u00b7 printable \u00b7 $24.00",
+    status: "Available",
+    href: "#collection",
+    cta: "Details",
+  },
+  {
+    id: 3,
     title: "Ingredient glossary",
     format: "Reference \u00b7 digital",
     status: "In production",
   },
   {
-    id: 3,
+    id: 4,
     title: "Routine templates",
     format: "Worksheets \u00b7 printable",
     status: "In production",
   },
   {
-    id: 4,
+    id: 5,
     title: "Kids Play Club song sheets",
     format: "Printables \u00b7 activity",
     status: "Planned",
@@ -65,8 +73,9 @@ const Library = () => (
               {href ? (
                 <a
                   href={href}
-                  target="_blank"
-                  rel="noreferrer"
+                  {...(href.startsWith("#")
+                    ? {}
+                    : { target: "_blank", rel: "noreferrer" })}
                   className="font-sans text-[11px] font-bold uppercase tracking-[0.18em] text-ink underline-offset-4 hover:text-burgundy hover:underline"
                 >
                   {cta}

@@ -21,3 +21,7 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# paid product files stay out of version control
+*.pdf
+!public/resume.pdf

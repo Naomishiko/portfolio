@@ -5,12 +5,12 @@ import { BOOK_URL } from "./Portfolio";
 const entries = [
   {
     id: 1,
-    when: "This month",
-    title: "Naomi Studio launches with a new identity",
+    when: "Just launched",
+    title: "The Beauty Essentials Collection",
     detail:
-      "A single home for the publishing, technology and education work, with a new wordmark and a warmer tone.",
-    href: "#about",
-    cta: "The founder",
+      "Planners, journals and trackers for understanding your skin and organising a routine. Instant download, $24.",
+    href: "#collection",
+    cta: "The collection",
   },
   {
     id: 2,

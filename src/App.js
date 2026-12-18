@@ -7,6 +7,7 @@ import NavBar from "./components/NavBar";
 import Portfolio, { techProjects, studioProjects } from "./components/Portfolio";
 import Reviews from "./components/Reviews";
 import Book from "./components/Book";
+import Collection from "./components/Collection";
 import Channel from "./components/Channel";
 import Studio from "./components/Studio";
 import Notes from "./components/Notes";
@@ -35,6 +36,7 @@ function App() {
         <WhatsNew />
         <About />
         <Book />
+        <Collection />
         <Portfolio
           id="technology"
           title="The Lab"
