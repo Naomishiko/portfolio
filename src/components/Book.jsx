@@ -77,7 +77,7 @@ const Book = () => {
                 <span aria-hidden="true">&rarr;</span>
               </a>
               <p className="font-sans text-[11px] font-bold uppercase tracking-[0.18em] text-muted">
-                142 pages &middot; Paperback &middot; $16.99
+                152 pages &middot; Paperback &middot; $16.99
               </p>
             </div>
           </div>
