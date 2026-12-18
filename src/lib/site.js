@@ -1,5 +1,3 @@
-export const EMAIL = "hello@naomistudio.tech";
-export const CONTACT_EMAIL = "contact@naomistudio.tech";
 export const X_URL = "https://x.com/naomisshiko";
 
 // Payhip product URL for The Beauty Essentials Collection. Empty string falls

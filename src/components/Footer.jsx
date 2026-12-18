@@ -1,5 +1,5 @@
 import React from "react";
-import { CONTACT_EMAIL, EMAIL, X_URL } from "../lib/site";
+import { X_URL } from "../lib/site";
 import { scrollToSection } from "../lib/scrollToSection";
 
 const columns = [
@@ -41,17 +41,6 @@ const Footer = () => (
             Independent by design. Limitless by vision.
           </p>
 
-          <div className="mt-6 flex flex-col gap-1">
-            {[EMAIL, CONTACT_EMAIL].map((address) => (
-              <a
-                key={address}
-                href={`mailto:${address}`}
-                className="w-fit font-sans text-sm text-ivory/80 underline-offset-4 transition-colors hover:text-gold-300 hover:underline"
-              >
-                {address}
-              </a>
-            ))}
-          </div>
         </div>
 
         <div className="grid grid-cols-2 gap-10 lg:col-span-6">
