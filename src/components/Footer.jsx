@@ -6,12 +6,12 @@ const columns = [
   {
     id: 1,
     heading: "Explore",
-    links: ["home", "about", "website"],
+    links: ["home", "about", "book"],
   },
   {
     id: 2,
     heading: "Work",
-    links: ["book", "toolkit", "reviews"],
+    links: ["channel", "website", "toolkit", "reviews"],
   },
   {
     id: 3,

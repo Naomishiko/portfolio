@@ -9,11 +9,12 @@ const NavBar = () => {
   const links = [
     { id: 1, link: "home" },
     { id: 2, link: "about" },
-    { id: 3, link: "website" },
-    { id: 4, link: "book" },
-    { id: 5, link: "toolkit" },
-    { id: 6, link: "reviews" },
-    { id: 7, link: "contact" },
+    { id: 3, link: "book" },
+    { id: 4, link: "channel" },
+    { id: 5, link: "website" },
+    { id: 6, link: "toolkit" },
+    { id: 7, link: "reviews" },
+    { id: 8, link: "contact" },
   ];
 
   const goTo = (e, target) => {

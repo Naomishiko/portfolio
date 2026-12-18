@@ -6,6 +6,7 @@ import NavBar from "./components/NavBar";
 import Portfolio from "./components/Portfolio";
 import Reviews from "./components/Reviews";
 import Book from "./components/Book";
+import Channel from "./components/Channel";
 import Footer from "./components/Footer";
 
 function App() {
@@ -15,8 +16,9 @@ function App() {
         <NavBar />
         <Home />
         <About />
-        <Portfolio />
         <Book />
+        <Channel />
+        <Portfolio />
         <Experience />
         <Reviews />
         <Contact />

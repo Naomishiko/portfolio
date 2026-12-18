@@ -7,6 +7,9 @@ import arclane from "../assets/portfolio/arclane.jpg";
 import beautyProductDictionary from "../assets/portfolio/beautyProductDictionary.jpg";
 import kidsPlayClub from "../assets/portfolio/kidsPlayClub.jpg";
 
+export const CHANNEL_URL =
+  "https://www.youtube.com/@kidsplayclubb";
+
 export const BOOK_URL =
   "https://www.lulu.com/shop/naomi-shiko/the-beauty-product-dictionary/paperback/product-rm7r9jn.html";
 
@@ -24,7 +27,7 @@ const Portfolio = () => {
       src: kidsPlayClub,
       title: "kids play club",
       desc: "Nursery rhymes & learning songs",
-      url: "https://www.youtube.com/@kidsplayclubb",
+      url: CHANNEL_URL,
       cta: "Watch",
       tag: "YouTube",
     },
