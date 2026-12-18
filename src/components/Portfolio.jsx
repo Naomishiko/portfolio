@@ -147,6 +147,9 @@ const Portfolio = ({
   const drift = slides.length > 2;
 
   const trackRef = useRef(null);
+  const pausedUntil = useRef(0);
+  const hovering = useRef(false);
+  const drag = useRef({ active: false, x: 0, left: 0, moved: 0 });
 
   useEffect(() => {
     const track = trackRef.current;
@@ -155,25 +158,33 @@ const Portfolio = ({
     const reduce = window.matchMedia?.(
       "(prefers-reduced-motion: reduce)"
     ).matches;
-    const speed = reduce ? 0.012 : 0.034;
+    const speed = reduce ? 0 : 0.034;
 
-    const first = track.children[0];
-    const firstClone = track.children[slides.length];
-    const loopWidth =
-      first && firstClone
+    const loopWidth = () => {
+      const first = track.children[0];
+      const firstClone = track.children[slides.length];
+      return first && firstClone
         ? firstClone.offsetLeft - first.offsetLeft
         : track.scrollWidth / 2;
+    };
 
     let frame;
     let previous = performance.now();
 
     const step = (now) => {
-      const elapsed = now - previous;
+      const elapsed = Math.min(now - previous, 64);
       previous = now;
-      track.scrollLeft += elapsed * speed;
-      if (loopWidth > 0 && track.scrollLeft >= loopWidth) {
-        track.scrollLeft -= loopWidth;
+
+      if (speed && !hovering.current && !drag.current.active && now > pausedUntil.current) {
+        track.scrollLeft += elapsed * speed;
       }
+
+      const width = loopWidth();
+      if (width > 0) {
+        if (track.scrollLeft >= width) track.scrollLeft -= width;
+        else if (track.scrollLeft < 0) track.scrollLeft += width;
+      }
+
       frame = requestAnimationFrame(step);
     };
 
@@ -181,12 +192,46 @@ const Portfolio = ({
     return () => cancelAnimationFrame(frame);
   }, [slides.length]);
 
-  const scrollBy = (dir) => {
+  const slideStep = () => {
+    const track = trackRef.current;
+    if (!track) return 0;
+    const slide = track.querySelector(".work-slide");
+    return slide ? slide.offsetWidth + 24 : track.clientWidth * 0.8;
+  };
+
+  const nudge = (dir) => {
     const track = trackRef.current;
     if (!track) return;
-    const slide = track.querySelector(".work-slide");
-    const step = slide ? slide.offsetWidth + 24 : track.clientWidth * 0.8;
-    track.scrollBy({ left: dir * step, behavior: "smooth" });
+    pausedUntil.current = performance.now() + 4000;
+    track.scrollBy({ left: dir * slideStep(), behavior: "smooth" });
+  };
+
+  const onPointerDown = (e) => {
+    if (e.pointerType !== "mouse") return;
+    const track = e.currentTarget;
+    drag.current = { active: true, x: e.clientX, left: track.scrollLeft, moved: 0 };
+  };
+
+  const onPointerMove = (e) => {
+    if (!drag.current.active) return;
+    const track = e.currentTarget;
+    const delta = e.clientX - drag.current.x;
+    drag.current.moved = Math.max(drag.current.moved, Math.abs(delta));
+    track.scrollLeft = drag.current.left - delta;
+  };
+
+  const endDrag = () => {
+    if (!drag.current.active) return;
+    drag.current.active = false;
+    pausedUntil.current = performance.now() + 3000;
+  };
+
+  const onClickCapture = (e) => {
+    if (drag.current.moved > 6) {
+      e.preventDefault();
+      e.stopPropagation();
+      drag.current.moved = 0;
+    }
   };
 
   return (
@@ -203,7 +248,22 @@ const Portfolio = ({
         {drift ? (
           <>
             <div className="work-scene mt-10">
-              <div className="work-track" ref={trackRef}>
+              <div
+                className="work-track cursor-grab select-none active:cursor-grabbing"
+                ref={trackRef}
+                onMouseEnter={() => {
+                  hovering.current = true;
+                }}
+                onMouseLeave={() => {
+                  hovering.current = false;
+                  endDrag();
+                }}
+                onPointerDown={onPointerDown}
+                onPointerMove={onPointerMove}
+                onPointerUp={endDrag}
+                onPointerCancel={endDrag}
+                onClickCapture={onClickCapture}
+              >
                 {[...slides, ...slides].map((item, i) => (
                   <Slide
                     key={`${item.id}-${i}`}
@@ -221,7 +281,7 @@ const Portfolio = ({
               <div className="flex gap-2">
                 <button
                   type="button"
-                  onClick={() => scrollBy(-1)}
+                  onClick={() => nudge(-1)}
                   aria-label="Previous projects"
                   className="work-nav"
                 >
@@ -229,7 +289,7 @@ const Portfolio = ({
                 </button>
                 <button
                   type="button"
-                  onClick={() => scrollBy(1)}
+                  onClick={() => nudge(1)}
                   aria-label="Next projects"
                   className="work-nav"
                 >

@@ -2,8 +2,8 @@ import React from "react";
 
 const hints = [
   { id: 1, label: "Beauty education", stage: "In development" },
-  { id: 2, label: "Applied AI", stage: "Research" },
-  { id: 3, label: "Publishing", stage: "Next title" },
+  { id: 2, label: "Applied AI & Innovation", stage: "Research" },
+  { id: 3, label: "Independent Publishing", stage: "Next title" },
 ];
 
 const Studio = () => (
