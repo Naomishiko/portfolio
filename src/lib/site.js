@@ -1,6 +1,5 @@
 export const X_URL = "https://x.com/naomisshiko";
 
-// Payhip product URL for The Beauty Essentials Collection, e.g.
-// "https://payhip.com/b/AbCdE". Until it is set, the button points at the
-// inquiry form instead of a checkout.
-export const COLLECTION_URL = "";
+// Payhip product URL for The Beauty Essentials Collection. Empty string falls
+// back to the inquiry form, which is what the button did before checkout existed.
+export const COLLECTION_URL = "https://payhip.com/b/4s5v9";
