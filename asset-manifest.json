@@ -1,18 +1,21 @@
 {
   "files": {
-    "main.css": "./static/css/main.f4f44c29.css",
-    "main.js": "./static/js/main.24202f22.js",
+    "main.css": "./static/css/main.92a4592e.css",
+    "main.js": "./static/js/main.a72cd0bd.js",
     "static/media/naomishiko.png": "./static/media/naomishiko.36d21545cb6c92ff2d62.png",
+    "static/media/glitter.png": "./static/media/glitter.ad0f5b235ca0db4da7fb.png",
+    "static/media/beautyProductDictionary.jpg": "./static/media/beautyProductDictionary.ec1de090848dd4d4ddf9.jpg",
     "static/media/duespy.jpg": "./static/media/duespy.fc6551631d369249338e.jpg",
     "static/media/arclane.jpg": "./static/media/arclane.87a649ba89271ccec017.jpg",
     "static/media/lebronjamesTrivia.jpg": "./static/media/lebronjamesTrivia.36a3a2dbd785be9d7c9a.jpg",
     "static/media/tictac.jpg": "./static/media/tictac.dc33886d7d26039bb28d.jpg",
+    "static/media/fabric.svg": "./static/media/fabric.2b6ba5cc70d165a0299c.svg",
     "index.html": "./index.html",
-    "main.f4f44c29.css.map": "./static/css/main.f4f44c29.css.map",
-    "main.24202f22.js.map": "./static/js/main.24202f22.js.map"
+    "main.92a4592e.css.map": "./static/css/main.92a4592e.css.map",
+    "main.a72cd0bd.js.map": "./static/js/main.a72cd0bd.js.map"
   },
   "entrypoints": [
-    "static/css/main.f4f44c29.css",
-    "static/js/main.24202f22.js"
+    "static/css/main.92a4592e.css",
+    "static/js/main.a72cd0bd.js"
   ]
 }
