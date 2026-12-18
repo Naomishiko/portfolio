@@ -2,13 +2,14 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
+    <link rel="icon" href="%PUBLIC_URL%/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="%PUBLIC_URL%/favicon.ico" sizes="any" />
     <link rel="icon" type="image/png" href="%PUBLIC_URL%/logo192.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#FAF5EC" />
+    <meta name="theme-color" content="#F6EFE9" />
     <meta
       name="description"
-      content="Naomi Studio — beauty, technology and innovation. Books, products and digital experiences by Naomi Shiko. Turning ideas into possibilities."
+      content="Naomi Studio is an independent studio working across beauty, technology and innovation: books, educational resources, digital products and ventures."
     />
     <link rel="canonical" href="https://www.naomistudio.tech/" />
 
@@ -37,7 +38,7 @@
       content="Beauty, technology and innovation. Books, products and digital experiences."
     />
     <meta name="twitter:image" content="https://www.naomistudio.tech/og-image.jpg" />
-    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/apple-touch-icon.png" />
     <!--
       manifest.json provides metadata used when your web app is installed on a
       user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/
@@ -56,24 +57,54 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Organization",
-        "name": "Naomi Studio",
-        "alternateName": "Beauty Knowledge Collection",
-        "url": "https://www.naomistudio.tech/",
-        "logo": "https://www.naomistudio.tech/naomistudio-logo.png",
-        "description": "Naomi Studio is an independent studio working across beauty, technology and innovation: publishing, educational resources, digital products and ventures.",
-        "founder": {
-          "@type": "Person",
-          "name": "Naomi Shiko",
-          "sameAs": [
-            "https://x.com/naomisshiko",
-            "https://www.youtube.com/@kidsplayclubb"
-          ]
-        },
-        "sameAs": [
-          "https://x.com/naomisshiko",
-          "https://www.youtube.com/@kidsplayclubb",
-          "https://www.lulu.com/shop/naomi-shiko/the-beauty-product-dictionary/paperback/product-rm7r9jn.html"
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://www.naomistudio.tech/#studio",
+            "name": "Naomi Studio",
+            "url": "https://www.naomistudio.tech/",
+            "logo": "https://www.naomistudio.tech/naomistudio-logo.png",
+            "email": "hello@naomistudio.tech",
+            "slogan": "Independent by design. Limitless by vision.",
+            "description": "Naomi Studio is an independent studio working across beauty, technology and innovation: publishing, educational resources, digital products and ventures.",
+            "founder": { "@id": "https://www.naomistudio.tech/#naomi" },
+            "sameAs": [
+              "https://x.com/naomisshiko",
+              "https://www.youtube.com/@kidsplayclubb",
+              "https://www.lulu.com/shop/naomi-shiko/the-beauty-product-dictionary/paperback/product-rm7r9jn.html"
+            ]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://www.naomistudio.tech/#naomi",
+            "name": "Naomi Shiko",
+            "jobTitle": "Founder",
+            "url": "https://www.naomistudio.tech/",
+            "worksFor": { "@id": "https://www.naomistudio.tech/#studio" },
+            "sameAs": [
+              "https://x.com/naomisshiko",
+              "https://www.youtube.com/@kidsplayclubb"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.naomistudio.tech/#website",
+            "url": "https://www.naomistudio.tech/",
+            "name": "Naomi Studio",
+            "inLanguage": "en",
+            "publisher": { "@id": "https://www.naomistudio.tech/#studio" }
+          },
+          {
+            "@type": "Book",
+            "@id": "https://www.naomistudio.tech/#book",
+            "name": "The Beauty Product Dictionary",
+            "author": { "@id": "https://www.naomistudio.tech/#naomi" },
+            "publisher": { "@id": "https://www.naomistudio.tech/#studio" },
+            "bookFormat": "https://schema.org/Paperback",
+            "numberOfPages": 152,
+            "inLanguage": "en",
+            "url": "https://www.lulu.com/shop/naomi-shiko/the-beauty-product-dictionary/paperback/product-rm7r9jn.html"
+          }
         ]
       }
     </script>

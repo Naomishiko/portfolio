@@ -70,7 +70,7 @@ const Reviews = () => {
   ).toFixed(1);
 
   return (
-    <div name="reviews" className="w-full bg-cream py-16 md:py-24">
+    <div name="reviews" className="w-full bg-white py-16 md:py-24">
       <div className="mx-auto flex max-w-screen-2xl flex-col px-6 md:px-10">
         <h2 className="font-serif text-5xl font-semibold leading-[1.05] tracking-tight text-ink sm:text-5xl md:text-6xl">
           Reviews

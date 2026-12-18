@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { EMAIL } from "../lib/site";
 
 const ENDPOINT = "https://getform.io/f/1d7a354f-ff32-4f8d-862f-83bcc0789a1a";
 
@@ -14,6 +15,7 @@ const inquiries = [
 const details = [
   { id: 1, k: "Response time", v: "Within 1 business day" },
   { id: 2, k: "Availability", v: "Open to new projects" },
+  { id: 3, k: "Email", v: EMAIL, href: `mailto:${EMAIL}` },
 ];
 
 const labelClass =
@@ -60,13 +62,24 @@ const Contact = () => {
           </div>
 
           <dl className="mt-12 max-w-md border-t border-line">
-            {details.map(({ id, k, v }) => (
+            {details.map(({ id, k, v, href }) => (
               <div
                 key={id}
                 className="flex items-baseline justify-between gap-6 border-b border-line py-4"
               >
                 <dt className={labelClass}>{k}</dt>
-                <dd className="font-sans text-sm font-medium text-ink">{v}</dd>
+                <dd className="font-sans text-sm font-medium text-ink">
+                  {href ? (
+                    <a
+                      href={href}
+                      className="underline-offset-4 hover:text-burgundy hover:underline"
+                    >
+                      {v}
+                    </a>
+                  ) : (
+                    v
+                  )}
+                </dd>
               </div>
             ))}
           </dl>
@@ -165,6 +178,17 @@ const Contact = () => {
                 "That did not go through. Please try again in a moment."}
             </p>
           </div>
+
+          <p className="font-sans text-xs leading-relaxed text-muted">
+            By sending an inquiry you agree to the{" "}
+            <a
+              href="privacy.html"
+              className="text-ink underline-offset-4 hover:text-burgundy hover:underline"
+            >
+              privacy policy
+            </a>
+            . Details are used to reply to you and nothing else.
+          </p>
         </form>
       </div>
     </div>

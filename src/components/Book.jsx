@@ -17,7 +17,7 @@ const contents = [
 
 const Book = () => {
   return (
-    <div name="books" className="w-full bg-white py-16 md:py-24">
+    <div name="books" className="w-full bg-cream py-16 md:py-24">
       <div className="mx-auto flex max-w-screen-2xl flex-col px-6 md:px-10">
         <p className="font-sans text-[11px] font-bold uppercase tracking-[0.24em] text-clay">
           Books
