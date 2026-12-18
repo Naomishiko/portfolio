@@ -9,6 +9,7 @@
   bottom: calc(100% + 10px);
   z-index: 90;
   width: 252px;
+  max-width: calc(100vw - 32px);
   padding: 10px;
   background: #3a1420;
   border: 1px solid hsla(36, 39%, 73%, 0.45);
@@ -43,6 +44,8 @@
   text-transform: uppercase;
   text-decoration: none;
   color: hsla(28, 42%, 94%, 0.78);
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .footer-share__item:hover,
@@ -64,9 +67,10 @@
   background: hsla(28, 42%, 94%, 0.15);
 }
 
-@media (max-width: 420px) {
+@media (max-width: 639px) {
   .footer-share__menu {
     right: auto;
     left: 0;
+    width: min(252px, calc(100vw - 48px));
   }
 }
