@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "./static/css/main.cb94b585.css",
-    "main.js": "./static/js/main.c5e113d9.js",
+    "main.css": "./static/css/main.0529cbb1.css",
+    "main.js": "./static/js/main.a0a11ab3.js",
     "static/media/naomishiko-896.webp": "./static/media/naomishiko-896.1ff9804ea36029f1b480.webp",
     "static/media/beautyProductDictionary.webp": "./static/media/beautyProductDictionary.87949e94cb183f194b84.webp",
     "static/media/glitter.webp": "./static/media/glitter.f66d288bd9d57f882457.webp",
@@ -13,11 +13,11 @@
     "static/media/tictac.webp": "./static/media/tictac.95bcc57ca5530b0488e2.webp",
     "static/media/fabric.svg": "./static/media/fabric.2b6ba5cc70d165a0299c.svg",
     "index.html": "./index.html",
-    "main.cb94b585.css.map": "./static/css/main.cb94b585.css.map",
-    "main.c5e113d9.js.map": "./static/js/main.c5e113d9.js.map"
+    "main.0529cbb1.css.map": "./static/css/main.0529cbb1.css.map",
+    "main.a0a11ab3.js.map": "./static/js/main.a0a11ab3.js.map"
   },
   "entrypoints": [
-    "static/css/main.cb94b585.css",
-    "static/js/main.c5e113d9.js"
+    "static/css/main.0529cbb1.css",
+    "static/js/main.a0a11ab3.js"
   ]
 }
