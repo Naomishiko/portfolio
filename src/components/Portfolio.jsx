@@ -2,6 +2,7 @@ import React from "react";
 import lebronjamesTrivia from "../assets/portfolio/lebronjamesTrivia.jpg";
 import tictac from "../assets/portfolio/tictac.jpg";
 import duespy from "../assets/portfolio/duespy.jpg";
+import beautyProductDictionary from "../assets/portfolio/beautyProductDictionary.jpg";
 
 const Portfolio = () => {
   const portfolios = [
@@ -27,6 +28,15 @@ const Portfolio = () => {
       url: "https://naomishiko.github.io/duespy/#top",
       cta: "Open",
     },
+    {
+      id: 4,
+      src: beautyProductDictionary,
+      title: "The Beauty Product Dictionary",
+      desc: "Skincare reference guide",
+      url: "https://www.lulu.com/shop/naomi-shiko/the-beauty-product-dictionary/paperback/product-rm7r9jn.html",
+      cta: "Buy",
+      fit: "contain",
+    },
   ];
 
   // repeat + duplicate so one loop half is always wider than the viewport
@@ -48,7 +58,7 @@ const Portfolio = () => {
 
         <div className="work-scene">
           <div className="work-track">
-            {slides.map(({ id, src, title, desc, url, cta = "Play" }, i) => (
+            {slides.map(({ id, src, title, desc, url, cta = "Play", fit }, i) => (
               <a
                 key={`${id}-${i}`}
                 href={url}
@@ -56,12 +66,18 @@ const Portfolio = () => {
                 rel="noreferrer"
                 className="work-slide"
               >
-                <div className="work-slide__media">
+                <div
+                  className={`work-slide__media${
+                    fit === "contain" ? " work-slide__media--contain" : ""
+                  }`}
+                >
                   <img src={src} alt={title} />
                 </div>
                 <div className="work-slide__body">
                   <p className="font-serif text-xl text-ink">{title}</p>
-                  <p className="font-sans text-sm font-light text-ink/85">{desc}</p>
+                  <p className="font-sans text-sm font-light text-ink/85 work-slide__desc">
+                    {desc}
+                  </p>
                   <span className="work-slide__cta">
                     {cta}
                     <span aria-hidden="true">&rarr;</span>

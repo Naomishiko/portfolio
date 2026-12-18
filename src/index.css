@@ -326,7 +326,7 @@
   display: flex;
   gap: 2rem;
   width: max-content;
-  animation: work-slide 104s linear infinite;
+  animation: work-slide 139s linear infinite;
 }
 
 .work-track:hover {
@@ -399,13 +399,37 @@
   transform: scale(1.08);
 }
 
+/* Portrait book covers: show whole, on a blush backdrop, and skip the zoom
+   that would otherwise clip the edges */
+.work-slide__media--contain {
+  background: linear-gradient(160deg, #fdf1f7, #f7e4ee);
+}
+
+.work-slide__media--contain img {
+  object-fit: contain;
+  padding: 0.6rem;
+}
+
+.work-slide:hover .work-slide__media--contain img,
+.work-slide:focus-visible .work-slide__media--contain img {
+  transform: none;
+}
+
 .work-slide__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
   padding: 1rem 1.25rem 1.25rem;
+}
+
+.work-slide__desc {
+  flex: 1;
 }
 
 .work-slide__cta {
   display: inline-flex;
   align-items: center;
+  align-self: flex-start;
   gap: 0.35rem;
   margin-top: 0.7rem;
   border-radius: 9999px;
