@@ -63,6 +63,9 @@ const Channel = () => {
             </ul>
 
             <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-3">
+              <p className="font-sans text-[11px] font-bold uppercase tracking-[0.18em] text-muted">
+                Free to watch
+              </p>
               <a
                 href={CHANNEL_URL}
                 target="_blank"
@@ -72,9 +75,6 @@ const Channel = () => {
                 Watch on YouTube
                 <span aria-hidden="true">&rarr;</span>
               </a>
-              <p className="font-sans text-[11px] font-bold uppercase tracking-[0.18em] text-muted">
-                Free to watch
-              </p>
             </div>
           </div>
         </div>
