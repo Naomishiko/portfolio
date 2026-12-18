@@ -8,7 +8,7 @@ const entries = [
     when: "This month",
     title: "Naomi Studio launches with a new identity",
     detail:
-      "A single home for the publishing, technology and education work, with a new wordmark and a warmer palette.",
+      "A single home for the publishing, technology and education work, with a new wordmark and a warmer tone.",
     href: "#about",
     cta: "The founder",
   },
