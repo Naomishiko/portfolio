@@ -3,10 +3,16 @@ import cover from "../assets/portfolio/beautyProductDictionary.webp";
 import { BOOK_URL } from "./Portfolio";
 
 const contents = [
-  "Skincare ingredients explained",
-  "Product definitions",
-  "Routines for every skin type",
-  "Common beauty misconceptions",
+  "An extensive A–Z skincare dictionary",
+  "Skincare ingredients and their benefits",
+  "Product types and their purposes",
+  "Morning and evening skincare routines",
+  "Skincare for different skin types and concerns",
+  "Beauty myths, misconceptions, and fun facts",
+  "Ingredient labels and smart shopping tips",
+  "Everyday skincare advice for beginners",
+  "Interactive quizzes and beauty knowledge challenges",
+  "Practical pages to track your skincare journey",
 ];
 
 const Book = () => {
@@ -55,9 +61,15 @@ const Book = () => {
               you&apos;re a complete beginner or a passionate beauty enthusiast.
             </p>
 
-            <ul className="mt-6 grid grid-cols-1 gap-2 font-sans text-sm text-ink/85 sm:grid-cols-2">
+            <p className="mt-8 font-sans text-sm font-bold uppercase tracking-[0.18em] text-clay">
+              Inside, you&apos;ll discover:
+            </p>
+            <ul className="mt-4 font-sans text-sm text-ink/85 sm:columns-2 sm:gap-x-10">
               {contents.map((item) => (
-                <li key={item} className="flex items-start gap-2">
+                <li
+                  key={item}
+                  className="mb-2 flex break-inside-avoid items-start gap-2"
+                >
                   <span aria-hidden="true" className="text-clay">
                     &#10003;
                   </span>
@@ -65,6 +77,14 @@ const Book = () => {
                 </li>
               ))}
             </ul>
+
+            <p className="mt-8 font-sans text-base leading-relaxed text-ink/85 md:text-lg">
+              Build your beauty knowledge, shop with confidence, and make more informed
+              skincare choices.
+            </p>
+            <p className="mt-6 font-sans text-lg font-black uppercase tracking-[0.2em] text-clay">
+              Understand. Choose. Care.
+            </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-3">
               <a

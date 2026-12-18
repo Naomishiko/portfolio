@@ -13,6 +13,15 @@ test("shows the book instead of the logos showcase", () => {
   expect(screen.queryByText("Aurelia")).toBeNull();
 });
 
+test("lists what is inside the book", () => {
+  render(<Book />);
+
+  expect(screen.getByText(/Inside, you/i)).toBeTruthy();
+  expect(screen.getByText(/A–Z skincare dictionary/i)).toBeTruthy();
+  expect(screen.getByText(/Interactive quizzes/i)).toBeTruthy();
+  expect(screen.getByText(/Understand\. Choose\. Care\./i)).toBeTruthy();
+});
+
 test("links to the Lulu store page", () => {
   render(<Book />);
 
