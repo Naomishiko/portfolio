@@ -1,0 +1,72 @@
+.footer-share {
+  position: relative;
+  display: inline-flex;
+}
+
+.footer-share__menu {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 10px);
+  z-index: 90;
+  width: 252px;
+  padding: 10px;
+  background: #3a1420;
+  border: 1px solid hsla(36, 39%, 73%, 0.45);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.42);
+}
+
+.footer-share__menu[hidden] {
+  display: none;
+}
+
+.footer-share__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px;
+}
+
+.footer-share__item {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 6px;
+  width: 100%;
+  padding: 9px 10px;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  line-height: 1;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: hsla(28, 42%, 94%, 0.78);
+}
+
+.footer-share__item:hover,
+.footer-share__item:focus-visible {
+  background: hsla(28, 42%, 94%, 0.08);
+  color: #d5c0a0;
+  outline: none;
+}
+
+.footer-share__arrow {
+  font-size: 11px;
+  letter-spacing: 0;
+  opacity: 0.45;
+}
+
+.footer-share__rule {
+  height: 1px;
+  margin: 8px 2px;
+  background: hsla(28, 42%, 94%, 0.15);
+}
+
+@media (max-width: 420px) {
+  .footer-share__menu {
+    right: auto;
+    left: 0;
+  }
+}
