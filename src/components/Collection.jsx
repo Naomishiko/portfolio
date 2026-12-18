@@ -119,10 +119,7 @@ const Collection = () => {
                 <p className="font-serif text-lg italic leading-snug text-ivory/85">
                   Understand. Organize. Glow.
                 </p>
-                <p className="mt-6 font-sans text-[10px] uppercase tracking-[0.22em] text-gold-300">
-                  New files added
-                </p>
-                <p className="mt-1 font-sans text-[10px] font-semibold uppercase tracking-[0.22em] text-ivory/55">
+                <p className="mt-6 font-sans text-[10px] font-semibold uppercase tracking-[0.22em] text-ivory/60">
                   Ultimate Skincare Bundle
                 </p>
               </div>
