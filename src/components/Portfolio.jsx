@@ -1,4 +1,4 @@
-import React, { useRef } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { FaChevronLeft, FaChevronRight } from "react-icons/fa";
 import lebronjamesTrivia from "../assets/portfolio/lebronjamesTrivia.jpg";
 import tictac from "../assets/portfolio/tictac.jpg";
@@ -87,6 +87,39 @@ const Portfolio = () => {
   const slides = portfolios;
 
   const trackRef = useRef(null);
+  const [paused, setPaused] = useState(false);
+  const [inView, setInView] = useState(false);
+
+  useEffect(() => {
+    const track = trackRef.current;
+    if (!track || typeof IntersectionObserver === "undefined") return;
+    const observer = new IntersectionObserver(
+      ([entry]) => setInView(entry.isIntersecting),
+      { threshold: 0.35 }
+    );
+    observer.observe(track);
+    return () => observer.disconnect();
+  }, []);
+
+  useEffect(() => {
+    const track = trackRef.current;
+    if (!track || paused || !inView) return;
+    if (window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) return;
+
+    const id = window.setInterval(() => {
+      const slide = track.querySelector(".work-slide");
+      const step = slide ? slide.offsetWidth + 24 : track.clientWidth * 0.8;
+      const atEnd =
+        track.scrollLeft >= track.scrollWidth - track.clientWidth - 8;
+      if (atEnd) {
+        track.scrollTo({ left: 0, behavior: "smooth" });
+      } else {
+        track.scrollBy({ left: step, behavior: "smooth" });
+      }
+    }, 3800);
+
+    return () => window.clearInterval(id);
+  }, [paused, inView]);
 
   const scrollBy = (dir) => {
     const track = trackRef.current;
@@ -108,7 +141,15 @@ const Portfolio = () => {
         </p>
 
         <div className="work-scene mt-10">
-          <div className="work-track" ref={trackRef}>
+          <div
+            className="work-track"
+            ref={trackRef}
+            onMouseEnter={() => setPaused(true)}
+            onMouseLeave={() => setPaused(false)}
+            onFocus={() => setPaused(true)}
+            onBlur={() => setPaused(false)}
+            onTouchStart={() => setPaused(true)}
+          >
             {slides.map(({ id, src, title, desc, url, cta, rating, tag, fit }, i) => (
               <a
                 key={`${id}-${i}`}
@@ -149,7 +190,7 @@ const Portfolio = () => {
 
         <div className="mt-6 flex items-center justify-between gap-4">
           <p className="font-sans text-[11px] font-bold uppercase tracking-[0.18em] text-muted">
-            Drag or use the arrows
+            Drag or use the arrows &middot; it slides on its own
           </p>
           <div className="flex gap-2">
             <button

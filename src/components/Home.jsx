@@ -4,7 +4,7 @@ import naomishiko from "../assets/naomishiko.png";
 const stats = [
   { id: 1, value: "6+", label: "Projects shipped" },
   { id: 2, value: "5.0", label: "Average review" },
-  { id: 3, value: "100%", label: "Client satisfaction" },
+  { id: 3, value: "1", label: "Book published" },
 ];
 
 const Home = () => {
@@ -16,17 +16,18 @@ const Home = () => {
       <div className="relative mx-auto flex w-full max-w-screen-2xl flex-col items-center justify-center gap-10 px-6 pb-16 pt-24 md:min-h-screen md:flex-row md:gap-20 md:px-10 md:py-0">
         <div className="flex flex-1 flex-col justify-center text-center md:text-left">
           <p className="font-sans text-[15.94px] font-bold uppercase tracking-[0.12em] text-clay sm:tracking-[0.24em]">
-            Creative Developer &amp; Designer
+            Designer, Author &amp; Creator
           </p>
           <p className="mt-4 font-sans text-4xl font-black uppercase leading-[1.02] tracking-tight text-ink sm:text-5xl md:text-6xl">
             Hello, I&apos;m Naomi
           </p>
           <p className="mt-6 max-w-xl font-sans text-xl font-bold uppercase leading-[1.1] tracking-tight text-ink sm:text-2xl md:text-3xl">
-            Design, code, and a little sparkle.
+            Design, stories, and a little sparkle.
           </p>
           <p className="mt-5 max-w-lg font-sans text-base leading-relaxed text-muted md:text-lg">
-            I build websites and brand marks that feel considered from the first
-            pixel to the final interaction.
+            I write books, make songs for little ones, and design brand marks,
+            covers, and the occasional website &mdash; all of it considered, from
+            the first idea to the last detail.
           </p>
 
           <dl className="mt-10 grid w-full max-w-md grid-cols-3 gap-4 border-t border-line pt-6">
