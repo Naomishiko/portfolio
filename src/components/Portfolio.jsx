@@ -20,6 +20,15 @@ const Stars = ({ value }) => (
 const Portfolio = () => {
   const portfolios = [
     {
+      id: 6,
+      src: kidsPlayClub,
+      title: "kids play club",
+      desc: "Nursery rhymes & learning songs",
+      url: "https://www.youtube.com/@kidsplayclubb",
+      cta: "Watch",
+      tag: "YouTube",
+    },
+    {
       id: 3,
       src: duespy,
       title: "Duespy",
@@ -69,15 +78,6 @@ const Portfolio = () => {
       rating: 5,
       tag: "Book",
       fit: "contain",
-    },
-    {
-      id: 6,
-      src: kidsPlayClub,
-      title: "kids play club",
-      desc: "Nursery rhymes & learning songs",
-      url: "https://www.youtube.com/@kidsplayclubb",
-      cta: "Watch",
-      tag: "YouTube",
     },
   ];
 
