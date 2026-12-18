@@ -26,13 +26,7 @@ const Home = () => {
           <p className="mt-6 max-w-xl font-serif text-2xl font-normal italic leading-snug text-burgundy sm:text-3xl">
             Turning ideas into possibilities.
           </p>
-          <p className="mt-5 max-w-lg font-sans text-base leading-relaxed text-muted md:text-lg">
-            I&apos;m Naomi Shiko, an entrepreneur exploring the intersection of
-            beauty, technology, creativity and innovation. I create meaningful
-            products, educational resources and digital experiences.
-          </p>
-
-          <div className="mt-8 flex flex-wrap items-center justify-center gap-3 md:justify-start">
+          <div className="mt-10 flex flex-wrap items-center justify-center gap-3 md:justify-start">
             <a
               href="#technology"
               onClick={(e) => {
