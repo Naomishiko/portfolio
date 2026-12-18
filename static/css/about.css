@@ -1,0 +1,16 @@
+@media (min-width: 1200px) {
+  .about-bio {
+    columns: 2;
+    column-gap: 4rem;
+  }
+
+  .about-bio > h3,
+  .about-bio > p:first-of-type {
+    -webkit-column-span: all;
+    column-span: all;
+  }
+}
+
+.about-bio > * {
+  break-inside: avoid;
+}
