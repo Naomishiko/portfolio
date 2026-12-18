@@ -17,7 +17,7 @@ const Book = () => {
           Book
         </p>
         <p className="mt-3 font-sans text-4xl font-black uppercase tracking-tight text-ink sm:text-5xl md:text-6xl">
-          The Book
+          My Book
         </p>
         <div className="mt-6 h-px w-full bg-ink" />
         <p className="mt-6 font-sans text-sm font-medium uppercase tracking-[0.18em] text-muted">
