@@ -11,7 +11,7 @@
   padding: 8px 16px;
   border: 1px solid var(--gold, #b69b72);
   background: transparent;
-  color: var(--burgundy, #72243d);
+  color: var(--burgundy, #7d6650);
   cursor: pointer;
   font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
   font-size: 11.55px;
@@ -24,8 +24,8 @@
 
 .article-share__button:hover,
 .article-share__button:focus-visible {
-  border-color: var(--burgundy, #72243d);
-  color: var(--burgundy, #72243d);
+  border-color: #b39a80;
+  color: var(--burgundy, #7d6650);
   outline: none;
 }
 
