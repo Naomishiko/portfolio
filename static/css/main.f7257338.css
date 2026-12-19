@@ -20,3 +20,7 @@ footer.bg-espresso a:not(.footer-share__item):hover{color:#3a0e22}
 a.inline-flex.font-semibold.text-burgundy[href="#contact"]{position:relative}
 a.inline-flex.font-semibold.text-burgundy[href="#contact"]::after{background:currentColor;bottom:-4px;content:"";height:1px;left:0;pointer-events:none;position:absolute;right:0;transform:scaleX(0);transform-origin:left center;transition:transform .25s ease}
 a.inline-flex.font-semibold.text-burgundy[href="#contact"]:focus-visible::after,a.inline-flex.font-semibold.text-burgundy[href="#contact"]:hover::after{transform:scaleX(1)}
+/* Search hover line */
+button[aria-label="Search the studio"]{position:relative}
+button[aria-label="Search the studio"]::after{background:currentColor;bottom:-4px;content:"";height:1px;left:0;pointer-events:none;position:absolute;right:0;transform:scaleX(0);transform-origin:left center;transition:transform .25s ease}
+button[aria-label="Search the studio"]:focus-visible::after,button[aria-label="Search the studio"]:hover::after{transform:scaleX(1)}
