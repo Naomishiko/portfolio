@@ -18,3 +18,13 @@
 .about-bio > * {
   break-inside: avoid;
 }
+
+#about > div > h2 {
+  font-size: 40.8px;
+}
+
+@media (min-width: 768px) {
+  #about > div > h2 {
+    font-size: 51px;
+  }
+}
