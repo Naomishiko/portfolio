@@ -257,150 +257,110 @@
     }
   ]
 }
-</script><script defer="defer" src="./static/js/main.f41cfffb.js?v=8"></script><link href="./static/css/main.f7257338.css?v=21" rel="stylesheet"><link href="./static/css/share-menu.css?v=5" rel="stylesheet"><link href="./static/css/journal.css?v=7" rel="stylesheet"><link href="./static/css/sections.css?v=6" rel="stylesheet"><link href="./static/css/collection.css?v=1" rel="stylesheet"><link href="./static/css/article-share.css?v=11" rel="stylesheet"><script defer="defer" src="./static/js/article-share.js?v=5"></script><style>#home{height:auto;overflow:visible}#home>div{height:auto;padding-top:96px;padding-bottom:64px}@media (min-width:768px){#home>div{min-height:100vh}}</style></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id="root"></div><noscript><div style="max-width:44rem;margin:0 auto;padding:2rem 1.5rem;font-family:Inter,system-ui,sans-serif;color:#242424;background:#f6efe9"><p style="font-size:0.98175rem;line-height:1.7">Explore Naomi Studio by Naomi Shiko, an independent entrepreneur bringing together beauty, technology, AI, publishing and creative innovation.</p><p style="margin-top:1rem"><a href="/collaborate.html">How a project runs</a> · <a href="/privacy.html">Privacy Policy</a> · <a href="/terms.html">Terms of Use</a></p><h2 style="font-size:0.721875rem;letter-spacing:.2em;text-transform:uppercase;color:#5f5a56;margin:2rem 0 .75rem">Studio Journal</h2><ul style="list-style:none;padding:0;margin:0"><li><a href="/journal/from-a-coding-portfolio-to-a-brand-without-boundaries/">From a Coding Portfolio to a Brand Without Boundaries</a></li><li><a href="/journal/i-learned-to-code-before-ai/">I Learned to Code Before AI. Here&#x27;s How I Feel About It Now.</a></li><li><a href="/journal/is-learning-to-code-still-worth-it-in-2026/">Is Learning to Code Still Worth It in 2026?</a></li><li><a href="/journal/why-id-choose-a-20-skincare-product-over-a-50-one/">Why I&#x27;d Choose a $20 Skincare Product Over a $50 One</a></li><li><a href="/journal/your-skin-might-not-need-another-product/">Your Skin Might Not Need Another Product</a></li><li><a href="/journal/the-money-is-just-the-icing-on-the-cake/">The Money Is Just the Icing on the Cake</a></li><li><a href="/journal/i-started-looking-for-passive-income-and-found-something-more/">I Started Looking for Passive Income and Found Something More</a></li></ul></div></noscript><script>
+</script><script defer="defer" src="./static/js/main.f41cfffb.js?v=8"></script><link href="./static/css/main.f7257338.css?v=22" rel="stylesheet"><link href="./static/css/share-menu.css?v=5" rel="stylesheet"><link href="./static/css/journal.css?v=7" rel="stylesheet"><link href="./static/css/sections.css?v=6" rel="stylesheet"><link href="./static/css/collection.css?v=1" rel="stylesheet"><link href="./static/css/article-share.css?v=11" rel="stylesheet"><script defer="defer" src="./static/js/article-share.js?v=5"></script><style>#home{height:auto;overflow:visible}#home>div{height:auto;padding-top:96px;padding-bottom:64px}@media (min-width:768px){#home>div{min-height:100vh}}</style></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id="root"></div><noscript><div style="max-width:44rem;margin:0 auto;padding:2rem 1.5rem;font-family:Inter,system-ui,sans-serif;color:#242424;background:#f6efe9"><p style="font-size:0.98175rem;line-height:1.7">Explore Naomi Studio by Naomi Shiko, an independent entrepreneur bringing together beauty, technology, AI, publishing and creative innovation.</p><p style="margin-top:1rem"><a href="/collaborate.html">How a project runs</a> · <a href="/privacy.html">Privacy Policy</a> · <a href="/terms.html">Terms of Use</a></p><h2 style="font-size:0.721875rem;letter-spacing:.2em;text-transform:uppercase;color:#5f5a56;margin:2rem 0 .75rem">Studio Journal</h2><ul style="list-style:none;padding:0;margin:0"><li><a href="/journal/from-a-coding-portfolio-to-a-brand-without-boundaries/">From a Coding Portfolio to a Brand Without Boundaries</a></li><li><a href="/journal/i-learned-to-code-before-ai/">I Learned to Code Before AI. Here&#x27;s How I Feel About It Now.</a></li><li><a href="/journal/is-learning-to-code-still-worth-it-in-2026/">Is Learning to Code Still Worth It in 2026?</a></li><li><a href="/journal/why-id-choose-a-20-skincare-product-over-a-50-one/">Why I&#x27;d Choose a $20 Skincare Product Over a $50 One</a></li><li><a href="/journal/your-skin-might-not-need-another-product/">Your Skin Might Not Need Another Product</a></li><li><a href="/journal/the-money-is-just-the-icing-on-the-cake/">The Money Is Just the Icing on the Cake</a></li><li><a href="/journal/i-started-looking-for-passive-income-and-found-something-more/">I Started Looking for Passive Income and Found Something More</a></li></ul></div></noscript><script>
 (function () {
-  function setupControls(strip) {
-    var controls = strip.nextElementSibling;
-    if (!controls || !controls.classList.contains('collection-slider-controls')) {
-      if (strip._nsScrollHandler) {
-        strip.removeEventListener('scroll', strip._nsScrollHandler);
-        strip._nsScrollHandler = null;
-      }
-      if (strip._nsResizeHandler) {
-        window.removeEventListener('resize', strip._nsResizeHandler);
-        strip._nsResizeHandler = null;
-      }
-      controls = document.createElement('div');
-      controls.className = 'collection-slider-controls';
-      controls.setAttribute('role', 'group');
-      controls.setAttribute('aria-label', 'Collection preview navigation');
-      var prev = document.createElement('button');
-      prev.type = 'button';
-      prev.className = 'collection-slider-arrow';
-      prev.setAttribute('aria-label', 'Previous collection preview');
-      prev.textContent = '\u2190';
-      var dotsWrap = document.createElement('div');
-      dotsWrap.className = 'collection-slider-dots';
-      dotsWrap.setAttribute('role', 'group');
-      dotsWrap.setAttribute('aria-label', 'Collection previews');
-      var next = document.createElement('button');
-      next.type = 'button';
-      next.className = 'collection-slider-arrow';
-      next.setAttribute('aria-label', 'Next collection preview');
-      next.textContent = '\u2192';
-      controls.appendChild(prev);
-      controls.appendChild(dotsWrap);
-      controls.appendChild(next);
-      strip.insertAdjacentElement('afterend', controls);
-
-      var cards = strip.querySelectorAll('figure');
-      for (var i = 0; i < cards.length; i++) {
-        var dot = document.createElement('button');
-        dot.type = 'button';
-        dot.className = 'collection-slider-dot';
-        var caption = cards[i].querySelector('figcaption');
-        dot.setAttribute('aria-label', 'Show ' + (caption ? caption.textContent.trim() : 'preview ' + (i + 1)) + ' preview');
-        (function (index) {
-          dot.addEventListener('click', function () { goTo(index); });
-        })(i);
-        dotsWrap.appendChild(dot);
-      }
-
-      function goTo(index) {
-        var currentCards = strip.querySelectorAll('figure');
-        var card = currentCards[index];
-        if (!card) return;
-        var left = card.getBoundingClientRect().left - strip.getBoundingClientRect().left + strip.scrollLeft;
-        strip.scrollTo({ left: left, behavior: 'smooth' });
-      }
-
-      function currentIndex() {
-        var currentCards = strip.querySelectorAll('figure');
-        if (strip.scrollWidth <= strip.clientWidth + 4) return 0;
-        var center = strip.scrollLeft + strip.clientWidth / 2;
-        var best = 0;
-        var bestDistance = Infinity;
-        for (var j = 0; j < currentCards.length; j++) {
-          var cardCenter = currentCards[j].offsetLeft + currentCards[j].offsetWidth / 2;
-          var distance = Math.abs(cardCenter - center);
-          if (distance < bestDistance) {
-            bestDistance = distance;
-            best = j;
-          }
-        }
-        return best;
-      }
-
-      function update() {
-        var currentCards = strip.querySelectorAll('figure');
-        var dots = controls.querySelectorAll('.collection-slider-dot');
-        var active = currentIndex();
-        for (var j = 0; j < dots.length; j++) {
-          dots[j].setAttribute('aria-current', j === active ? 'true' : 'false');
-        }
-        var max = strip.scrollWidth - strip.clientWidth;
-        var isStatic = strip.scrollWidth <= strip.clientWidth + 4;
-        controls.classList.toggle('is-static', isStatic);
-        prev.disabled = isStatic || strip.scrollLeft <= 1;
-        next.disabled = isStatic || strip.scrollLeft >= max - 1;
-      }
-
-      prev.addEventListener('click', function () { goTo(Math.max(0, currentIndex() - 1)); });
-      next.addEventListener('click', function () {
-        var currentCards = strip.querySelectorAll('figure');
-        goTo(Math.min(currentCards.length - 1, currentIndex() + 1));
-      });
-      controls.addEventListener('pointerenter', function () { if (strip._nsPause) strip._nsPause(); });
-      controls.addEventListener('pointerleave', function () { if (strip._nsResume) strip._nsResume(); });
-      strip._nsScrollHandler = update;
-      strip.addEventListener('scroll', update, { passive: true });
-      strip._nsResizeHandler = update;
-      window.addEventListener('resize', update);
-      strip._nsUpdateControls = update;
-      update();
-    } else if (strip._nsUpdateControls) {
-      strip._nsUpdateControls();
-    }
-  }
-
   function initInsideCollectionSlider() {
     var strip = document.querySelector('#collection div.snap-x');
     if (!strip) return;
-    if (!strip.querySelector('figure')) return;
-    setupControls(strip);
-    if (strip.dataset.nsAutoSlide || strip.scrollWidth <= strip.clientWidth + 4) return;
-    strip.dataset.nsAutoSlide = '1';
-    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    var hoverCapable = !!(window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches);
-    var paused = false;
-    function pause() { paused = true; }
-    function resume() { paused = false; }
-    strip._nsPause = pause;
-    strip._nsResume = resume;
-    function next() {
-      if (!paused) {
-        var cards = strip.querySelectorAll('figure');
-        var max = strip.scrollWidth - strip.clientWidth;
-        var target = null;
-        for (var i = 0; i < cards.length; i++) {
-          if (cards[i].offsetLeft > strip.scrollLeft + 8) { target = cards[i].offsetLeft; break; }
-        }
-        if (target === null || target > max) target = cards.length ? cards[0].offsetLeft : 0;
-        strip.scrollTo({ left: Math.min(target, max), behavior: 'smooth' });
+    var originals = Array.prototype.slice.call(strip.querySelectorAll('figure:not([data-ns-clone])'));
+    if (!originals.length) return;
+    var clones = strip.querySelectorAll('figure[data-ns-clone]');
+    if (clones.length !== originals.length) {
+      for (var i = clones.length - 1; i >= 0; i--) clones[i].parentNode.removeChild(clones[i]);
+      for (var j = 0; j < originals.length; j++) {
+        var clone = originals[j].cloneNode(true);
+        clone.setAttribute('data-ns-clone', 'true');
+        clone.setAttribute('aria-hidden', 'true');
+        strip.appendChild(clone);
       }
-      setTimeout(next, 4500);
     }
-    strip.addEventListener('pointerdown', pause, { passive: true });
-    strip.addEventListener('pointerup', resume, { passive: true });
-    strip.addEventListener('pointercancel', resume, { passive: true });
-    strip.addEventListener('touchstart', pause, { passive: true });
-    strip.addEventListener('touchend', resume, { passive: true });
-    if (hoverCapable) {
-      strip.addEventListener('mouseenter', pause);
-      strip.addEventListener('mouseleave', resume);
-    }
-    setTimeout(next, 2500);
+    setupControls(strip);
+    startMarquee(strip);
   }
+
+  function setupControls(strip) {
+    var controls = strip.nextElementSibling;
+    if (controls && controls.classList.contains('collection-slider-controls')) return;
+    controls = document.createElement('div');
+    controls.className = 'collection-slider-controls';
+    controls.setAttribute('role', 'group');
+    controls.setAttribute('aria-label', 'Collection preview navigation');
+    var prev = document.createElement('button');
+    prev.type = 'button';
+    prev.className = 'collection-slider-arrow';
+    prev.setAttribute('aria-label', 'Previous collection preview');
+    prev.textContent = '\u2190';
+    var next = document.createElement('button');
+    next.type = 'button';
+    next.className = 'collection-slider-arrow';
+    next.setAttribute('aria-label', 'Next collection preview');
+    next.textContent = '\u2192';
+    controls.appendChild(prev);
+    controls.appendChild(next);
+    strip.insertAdjacentElement('afterend', controls);
+    function step() {
+      var card = strip.querySelector('figure');
+      return card ? card.offsetWidth + 16 : 240;
+    }
+    function nudge(direction) {
+      strip._nsPauseUntil = performance.now() + 3000;
+      strip.scrollBy({ left: direction * step(), behavior: 'smooth' });
+    }
+    prev.addEventListener('click', function () { nudge(-1); });
+    next.addEventListener('click', function () { nudge(1); });
+  }
+
+  function startMarquee(strip) {
+    if (strip.dataset.nsMarquee) return;
+    strip.dataset.nsMarquee = '1';
+    var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var speed = reduced ? 0 : 0.035;
+    var hovered = false;
+    var dragging = false;
+    var dragStartX = 0;
+    var dragStartLeft = 0;
+    var last = performance.now();
+    function frame(now) {
+      var delta = Math.min(now - last, 64);
+      last = now;
+      var originals = strip.querySelectorAll('figure:not([data-ns-clone])');
+      var first = originals[0];
+      var cloneFirst = originals.length ? strip.querySelectorAll('figure')[originals.length] : null;
+      var loopWidth = first && cloneFirst ? cloneFirst.offsetLeft - first.offsetLeft : 0;
+      if (speed && !hovered && !dragging && now > (strip._nsPauseUntil || 0)) {
+        strip.scrollLeft += delta * speed;
+      }
+      if (loopWidth > 0) {
+        if (strip.scrollLeft >= loopWidth - 1) strip.scrollLeft = 0;
+        else if (strip.scrollLeft < 0) strip.scrollLeft = loopWidth - 1;
+      }
+      requestAnimationFrame(frame);
+    }
+    strip.addEventListener('mouseenter', function () { hovered = true; });
+    strip.addEventListener('mouseleave', function () { hovered = false; });
+    strip.addEventListener('pointerdown', function (event) {
+      if (event.pointerType === 'mouse') {
+        dragging = true;
+        dragStartX = event.clientX;
+        dragStartLeft = strip.scrollLeft;
+      }
+    });
+    strip.addEventListener('pointermove', function (event) {
+      if (dragging) strip.scrollLeft = dragStartLeft - (event.clientX - dragStartX);
+    });
+    function endDrag() {
+      if (dragging) {
+        dragging = false;
+        strip._nsPauseUntil = performance.now() + 1500;
+      }
+    }
+    strip.addEventListener('pointerup', endDrag);
+    strip.addEventListener('pointercancel', endDrag);
+    strip.addEventListener('touchstart', function () { hovered = true; }, { passive: true });
+    strip.addEventListener('touchend', function () { hovered = false; }, { passive: true });
+    requestAnimationFrame(frame);
+  }
+
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initInsideCollectionSlider);
   else initInsideCollectionSlider();
   var observer = new MutationObserver(initInsideCollectionSlider);
