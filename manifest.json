@@ -4,25 +4,25 @@
   "description": "Beauty, technology and innovation. Books, educational resources and digital products.",
   "icons": [
     {
-      "src": "favicon.svg",
+      "src": "naomistudio-favicon.svg",
       "type": "image/svg+xml",
       "sizes": "any",
       "purpose": "any"
     },
     {
-      "src": "logo192.png",
+      "src": "naomistudio-favicon-192.png",
       "type": "image/png",
       "sizes": "192x192",
       "purpose": "any"
     },
     {
-      "src": "logo512.png",
+      "src": "naomistudio-favicon-512.png",
       "type": "image/png",
       "sizes": "512x512",
       "purpose": "any"
     },
     {
-      "src": "logo-maskable.png",
+      "src": "naomistudio-favicon-maskable.png",
       "type": "image/png",
       "sizes": "512x512",
       "purpose": "maskable"
