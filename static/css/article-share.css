@@ -37,8 +37,8 @@
   width: 252px;
   max-width: calc(100vw - 32px);
   padding: 10px;
-  background: #3a1420;
-  border: 1px solid hsla(36, 39%, 73%, 0.45);
+  background: #b39a80;
+  border: 1px solid #7d6650;
   box-shadow: 0 20px 45px rgba(0, 0, 0, 0.42);
 }
 
@@ -69,15 +69,15 @@
   line-height: 1;
   text-transform: uppercase;
   text-decoration: none;
-  color: hsla(28, 42%, 94%, 0.78);
+  color: #3a0e22;
   min-width: 0;
   overflow-wrap: anywhere;
 }
 
 .article-share__item:hover,
 .article-share__item:focus-visible {
-  background: hsla(28, 42%, 94%, 0.08);
-  color: #d5c0a0;
+  background: rgba(58, 14, 34, 0.08);
+  color: #3a0e22;
   outline: none;
 }
 
@@ -91,7 +91,7 @@
 .article-share__rule {
   height: 1px;
   margin: 8px 2px;
-  background: hsla(28, 42%, 94%, 0.15);
+  background: rgba(58, 14, 34, 0.15);
 }
 
 .article-share__copy {
