@@ -104,3 +104,31 @@
     width: min(252px, calc(100vw - 48px));
   }
 }
+
+.article-share__native-wrap[hidden] {
+  display: none;
+}
+
+.home-share {
+  background: #F6EFE9;
+  border-top: 1px solid #e3dad2;
+  padding: 3rem 1.5rem;
+}
+
+.home-share__inner {
+  max-width: 44rem;
+  margin: 0 auto;
+}
+
+.home-share__title {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.75rem;
+  font-weight: 500;
+  line-height: 1.2;
+  color: #242424;
+  margin: 0 0 1.25rem;
+}
+
+.home-share .article-share {
+  margin-top: 0;
+}
