@@ -102,7 +102,7 @@ main{
 }
 
 .game-details-container h1{  
-    font-size: 1.5rem;
+    font-size: 1.275rem;
     text-decoration: underline;
 }
 
@@ -118,7 +118,7 @@ main{
 }
 
 .game-question-container h1{
-    font-size: 2.1rem;
+    font-size: 1.785rem;
     text-align: center;
     padding: 3px;
 }
@@ -218,7 +218,7 @@ input[type=radio]:checked ~ .option {
 }
 
 .modal-content-container h1{
-    font-size: 1.3rem;
+    font-size: 1.105rem;
     height: 3rem;
     color: lightgray;
     text-align: center;
@@ -253,7 +253,7 @@ input[type=radio]:checked ~ .option {
     outline: none;
     border: 1px solid rgb(252, 242, 241);
     color: white;
-    font-size: 1.1rem;
+    font-size: 0.935rem;
     cursor: pointer;
     border-radius: 20px;
 }
@@ -267,14 +267,14 @@ input[type=radio]:checked ~ .option {
         height: 80vh;
      }
      .game-details-container h1{
-        font-size: 0.8rem;
+        font-size: 0.68rem;
      }
  
      .game-question-container{
         height: 6rem;
      }
      .game-question-container h1{
-       font-size: 0.9rem;
+       font-size: 0.765rem;
     }
  
     .game-options-container span{
@@ -282,7 +282,7 @@ input[type=radio]:checked ~ .option {
         height: 2.5rem;
     }
     .game-options-container span label{
-        font-size: 0.8rem;
+        font-size: 0.68rem;
     }
     .modal-content-container{
         width: 90%;
@@ -290,7 +290,7 @@ input[type=radio]:checked ~ .option {
     }
     
     .modal-content-container h1{
-        font-size: 1.2rem;
+        font-size: 1.02rem;
     }
 }
 
@@ -300,7 +300,7 @@ input[type=radio]:checked ~ .option {
        height: 80vh;
     }
     .game-details-container h1{
-        font-size: 0.5rem;
+        font-size: 0.625rem;
     }
 
     .game-question-container{
@@ -308,7 +308,7 @@ input[type=radio]:checked ~ .option {
     }
 
     .game-question-container h1{
-        font-size: 0.9rem;
+        font-size: 0.765rem;
      }
 
     .game-options-container span{
@@ -319,7 +319,7 @@ input[type=radio]:checked ~ .option {
         height: 25rem;
     }
     .modal-content-container h1{
-        font-size: 1.2rem;
+        font-size: 1.02rem;
     }
 }
 
