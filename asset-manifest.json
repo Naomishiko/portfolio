@@ -1,6 +1,6 @@
 {
   "files": {
-    "main.css": "./static/css/main.5a27f828.css",
+    "main.css": "./static/css/main.f7257338.css",
     "main.js": "static/js/main.f41cfffb.js",
     "static/media/naomishiko-896.webp": "./static/media/naomishiko-896.1ff9804ea36029f1b480.webp",
     "static/media/cover-1086.webp": "./static/media/cover-1086.cb1afd3e534e165ed96e.webp",
@@ -19,10 +19,11 @@
     "static/media/tictac.webp": "./static/media/tictac.95bcc57ca5530b0488e2.webp",
     "static/media/preview-journal-day.webp": "./static/media/preview-journal-day.b4e6abe223ad9ffc21f1.webp",
     "index.html": "./index.html",
-    "static/media/fabric.svg": "./static/media/fabric.2b6ba5cc70d165a0299c.svg"
+    "static/media/fabric.svg": "./static/media/fabric.2b6ba5cc70d165a0299c.svg",
+    "main.f7257338.css.map": "./static/css/main.f7257338.css.map"
   },
   "entrypoints": [
-    "static/css/main.5a27f828.css",
+    "static/css/main.f7257338.css",
     "static/js/main.f41cfffb.js"
   ]
 }
