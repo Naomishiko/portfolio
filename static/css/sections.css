@@ -20,21 +20,21 @@
 }
 
 #about > div > h2 {
-  font-size: 36.414px;
+  font-size: 40.0554px;
 }
 
 @media (min-width: 768px) {
   #about > div > h2 {
-    font-size: 45.5175px;
+    font-size: 50.06925px;
   }
 }
 
 .about-bio > p:not([class]) {
-  font-size: 12.138px;
+  font-size: 13.3518px;
 }
 
 @media (min-width: 768px) {
   .about-bio > p:not([class]) {
-    font-size: 13.65525px;
+    font-size: 15.020775px;
   }
 }

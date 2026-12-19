@@ -36,12 +36,12 @@
 }
 
 .note-title {
-  font-size: 19.635px;
+  font-size: 21.5985px;
 }
 
 @media (min-width: 768px) {
   .note-title {
-    font-size: 24.99px;
+    font-size: 27.489px;
     line-height: 1.15;
   }
 }

@@ -14,7 +14,7 @@ body {
   background: var(--ivory);
   color: var(--ink);
   font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
-  font-size: 15.1725px;
+  font-size: 16.68975px;
   line-height: 1.7;
   -webkit-font-smoothing: antialiased;
 }
@@ -41,13 +41,13 @@ a { color: inherit; }
 
 .wordmark {
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 19.635px;
+  font-size: 21.5985px;
   letter-spacing: -0.01em;
   text-decoration: none;
 }
 
 .back {
-  font-size: 10.5px;
+  font-size: 11.55px;
   font-weight: 700;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -60,7 +60,7 @@ a { color: inherit; }
 main { padding: 72px 0 96px; }
 
 .eyebrow {
-  font-size: 10.5px;
+  font-size: 11.55px;
   font-weight: 700;
   letter-spacing: 0.24em;
   text-transform: uppercase;
@@ -70,7 +70,7 @@ main { padding: 72px 0 96px; }
 
 h1 {
   font-family: Georgia, "Times New Roman", serif;
-  font-size: clamp(32.13px, 5.355vw, 49.98px);
+  font-size: clamp(35.343px, 5.8905vw, 54.978px);
   font-weight: 500;
   line-height: 1.05;
   letter-spacing: -0.02em;
@@ -79,14 +79,14 @@ h1 {
 
 h2 {
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 21.42px;
+  font-size: 23.562px;
   font-weight: 500;
   line-height: 1.25;
   margin: 44px 0 12px;
 }
 
 .updated {
-  font-size: 10.5px;
+  font-size: 11.55px;
   letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--muted);
@@ -109,13 +109,13 @@ li { margin: 8px 0; }
   border-left: 2px solid var(--gold);
   padding-left: 18px;
   color: var(--muted);
-  font-size: 13.3875px;
+  font-size: 14.72625px;
 }
 
 footer {
   border-top: 1px solid var(--line);
   padding: 28px 0 40px;
-  font-size: 10.5px;
+  font-size: 11.55px;
   letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--muted);
