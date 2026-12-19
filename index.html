@@ -314,6 +314,7 @@
     if (strip.dataset.nsMarquee) return;
     strip.dataset.nsMarquee = '1';
     var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var hoverCapable = !!(window.matchMedia && window.matchMedia('(hover: hover)').matches);
     var speed = reduced ? 0 : 0.035;
     var hovered = false;
     var dragging = false;
@@ -336,8 +337,10 @@
       }
       requestAnimationFrame(frame);
     }
-    strip.addEventListener('mouseenter', function () { hovered = true; });
-    strip.addEventListener('mouseleave', function () { hovered = false; });
+    if (hoverCapable) {
+      strip.addEventListener('mouseenter', function () { hovered = true; });
+      strip.addEventListener('mouseleave', function () { hovered = false; });
+    }
     strip.addEventListener('pointerdown', function (event) {
       if (event.pointerType === 'mouse') {
         dragging = true;
@@ -358,6 +361,7 @@
     strip.addEventListener('pointercancel', endDrag);
     strip.addEventListener('touchstart', function () { hovered = true; }, { passive: true });
     strip.addEventListener('touchend', function () { hovered = false; }, { passive: true });
+    strip.addEventListener('touchcancel', function () { hovered = false; }, { passive: true });
     requestAnimationFrame(frame);
   }
 
