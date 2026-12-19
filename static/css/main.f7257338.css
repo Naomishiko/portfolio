@@ -12,3 +12,7 @@ footer.bg-espresso .text-ivory,footer.bg-espresso .text-ivory\/85,footer.bg-espr
 footer.bg-espresso .footer-share>button{border-color:#7d6650}
 footer.bg-espresso .footer-share>button:hover{border-color:#7d6650;color:#3a0e22}
 footer.bg-espresso a:not(.footer-share__item):hover{color:#3a0e22}
+/* Top navigation hover line */
+.nav-gold-btn{position:relative}
+.nav-gold-btn::after{background:currentColor;bottom:-5px;content:"";height:1px;left:0;pointer-events:none;position:absolute;right:0;transform:scaleX(0);transform-origin:left center;transition:transform .25s ease}
+.nav-gold-btn:focus-visible::after,.nav-gold-btn:hover::after{transform:scaleX(1)}
