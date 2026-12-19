@@ -28,3 +28,13 @@
     font-size: 51px;
   }
 }
+
+.about-bio > p:not([class]) {
+  font-size: 13.6px;
+}
+
+@media (min-width: 768px) {
+  .about-bio > p:not([class]) {
+    font-size: 15.3px;
+  }
+}
