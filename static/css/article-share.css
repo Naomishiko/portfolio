@@ -14,7 +14,7 @@
   color: var(--burgundy, #72243d);
   cursor: pointer;
   font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
-  font-size: 10px;
+  font-size: 10.5px;
   font-weight: 600;
   letter-spacing: 0.18em;
   line-height: 1;
@@ -63,7 +63,7 @@
   background: transparent;
   cursor: pointer;
   font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
-  font-size: 10px;
+  font-size: 10.5px;
   font-weight: 600;
   letter-spacing: 0.16em;
   line-height: 1;
@@ -83,7 +83,7 @@
 
 .article-share__arrow {
   margin-left: auto;
-  font-size: 10px;
+  font-size: 10.5px;
   letter-spacing: 0;
   opacity: 0.45;
 }
@@ -122,7 +122,7 @@
 
 .home-share__title {
   font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: 1.4875rem;
+  font-size: 1.561875rem;
   font-weight: 500;
   line-height: 1.2;
   color: #242424;
