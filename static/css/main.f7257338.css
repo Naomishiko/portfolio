@@ -38,6 +38,6 @@ button[aria-label="Search the studio"]:focus-visible::after,button[aria-label="S
 .collection-slider-arrow:disabled:hover{background:transparent;color:#3a0e22}
 .collection-slider-controls.is-static .collection-slider-arrow{display:none}
 /* Amazon-style Buy now button for The Beauty Essentials Collection */
-#collection a[href="https://payhip.com/b/4s5v9"]{background:#ffd814;border:1px solid #fcd200;border-radius:8px;color:#0f1111;letter-spacing:.02em;text-transform:capitalize;white-space:nowrap}
-#collection a[href="https://payhip.com/b/4s5v9"]:focus-visible{outline:2px solid #0f1111;outline-offset:2px}
-#collection a[href="https://payhip.com/b/4s5v9"]:hover{background:#f7ca00;border-color:#f2c200;color:#0f1111}
+#collection a[href="https://payhip.com/b/4s5v9"]{background:#fff;border:1px solid #b39a80;border-radius:8px;color:#3a0e22;letter-spacing:.02em;text-transform:capitalize;white-space:nowrap}
+#collection a[href="https://payhip.com/b/4s5v9"]:focus-visible{outline:2px solid #3a0e22;outline-offset:2px}
+#collection a[href="https://payhip.com/b/4s5v9"]:hover{background:#b39a80;border-color:#b39a80;color:#3a0e22}
