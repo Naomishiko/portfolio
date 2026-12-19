@@ -24,3 +24,20 @@ a.inline-flex.font-semibold.text-burgundy[href="#contact"]:focus-visible::after,
 button[aria-label="Search the studio"]{position:relative}
 button[aria-label="Search the studio"]::after{background:currentColor;bottom:-4px;content:"";height:1px;left:0;pointer-events:none;position:absolute;right:0;transform:scaleX(0);transform-origin:left center;transition:transform .25s ease}
 button[aria-label="Search the studio"]:focus-visible::after,button[aria-label="Search the studio"]:hover::after{transform:scaleX(1)}
+/* Inside the collection carousel controls */
+.collection-slider-controls{align-items:center;display:flex;gap:14px;justify-content:center;margin-top:16px}
+.collection-slider-dots{align-items:center;display:flex;gap:2px}
+.collection-slider-dot{background:transparent;border:0;cursor:pointer;height:18px;padding:0;position:relative;width:18px}
+.collection-slider-dot::before{background:transparent;border:1px solid #3a0e22;border-radius:50%;content:"";inset:4px;position:absolute;transition:background .2s ease,border-color .2s ease}
+.collection-slider-dot:hover::before{background:rgba(58,14,34,.25)}
+.collection-slider-dot[aria-current="true"]::before{background:#3a0e22;border-color:#3a0e22}
+.collection-slider-dot:focus-visible,.collection-slider-arrow:focus-visible{outline:2px solid #3a0e22;outline-offset:2px}
+.collection-slider-arrow{align-items:center;background:transparent;border:1px solid #3a0e22;border-radius:50%;color:#3a0e22;cursor:pointer;display:inline-flex;font-size:15px;height:32px;justify-content:center;line-height:1;padding:0;transition:background .2s ease,color .2s ease;width:32px}
+.collection-slider-arrow:hover{background:#3a0e22;color:#b39a80}
+.collection-slider-arrow:disabled{cursor:default;opacity:.3}
+.collection-slider-arrow:disabled:hover{background:transparent;color:#3a0e22}
+.collection-slider-controls.is-static .collection-slider-arrow{display:none}
+/* Amazon-style Buy now button for The Beauty Essentials Collection */
+#collection a[href="https://payhip.com/b/4s5v9"]{background:#ffd814;border:1px solid #fcd200;border-radius:8px;color:#0f1111;letter-spacing:.02em;text-transform:capitalize;white-space:nowrap}
+#collection a[href="https://payhip.com/b/4s5v9"]:focus-visible{outline:2px solid #0f1111;outline-offset:2px}
+#collection a[href="https://payhip.com/b/4s5v9"]:hover{background:#f7ca00;border-color:#f2c200;color:#0f1111}
